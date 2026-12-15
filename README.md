@@ -1,151 +1,175 @@
-# CHATGPT-CLAUDE-VIDEO-EFFECTS
+# Motion 100 · Video effects for ChatGPT and Claude
 
-**Sorav Jain × Digital Scholar** · Creator toolkit · v0.1
+**Sorav Jain × Digital Scholar** · [@soravjain](https://www.instagram.com/soravjain/)
 
-Try ten animated effects in a browser. The catalogue tracks 100 ideas, with 90 still planned.
+Choose a visual idea for an Instagram Reel or YouTube Short, then use its ID to brief an editor or AI coding assistant. Try **10 browser prototypes** on your own footage. The other **90 concepts are planned**.
 
-## Try a Reel
+[Try the studio](studio.html) · [Browse the index](#effect-index) · [Copy a prompt](#editing-prompts) · [View the poster](Motion100.svg)
 
-Download [studio.html](studio.html) using GitHub’s Download raw file button and open it locally in Chrome. Choose a preset, edit its text and load a vertical clip. The demo loops without a clip. This first version previews effects on a 9:16 centre crop. It does not upload footage or export the audio mix.
+[![Sorav Jain demonstrating 100 visual concepts, arranged in ten rows from camera movement to storytelling](Motion100.svg)](Motion100.svg)
 
-## Direct an AI editor
+*AI-generated concept art. Each row represents one category. The figures are illustrative, and the browser previews may differ from the artwork.*
 
-Give ChatGPT or Claude the studio file in a coding workspace and try this brief.
+## Try a four-second preview
 
-> Adapt effect 081 for a social media manager Reel. Reveal ₹20,000, ₹50,000 and ₹1,00,000 in sequence. Keep the presenter’s eyes clear and leave the bottom 15% for captions. Show a preview before exporting.
+1. Open [studio.html](studio.html) and select **Download raw file**. Open the downloaded file in Chrome.
+2. Choose **081 · Salary Ladder**. Keep the demo card or select a local video. A vertical clip works best.
+3. Enter `₹20,000|₹50,000|₹1,00,000` and click **Replay from start**. The vertical bars separate the three labels.
 
-Use the IDs below as project references. Native slash commands and automatic speech timing are future work.
+The studio runs locally without an API key. It displays a muted 9:16 centre crop and loops the animation every four seconds. It does not upload footage, mix audio or export MP4 files. If playback fails, try an H.264 MP4. For camera effects, use a clip with space around the subject.
 
-## Catalogue
+## Editing prompts
 
-**Bold** entries have browser previews. All others are planned.
+Attach the studio file and any relevant footage in a coding workspace that can read them. Include the effect name and timing. IDs are catalogue references, not built-in slash commands.
 
-### Camera
+**Compare three roles**
 
-- **001 · impact-zoom**
-- **002 · cinematic-drift**
-- 003 · snap-back
-- 004 · focus-shift
-- 005 · documentary-shake
-- 006 · digital-dolly
-- 007 · rhythm-zoom
-- 008 · speaker-follow
-- 009 · perspective-tilt
-- 010 · vertigo-push
+> Adapt 081 Salary Ladder to reveal ₹20K, ₹50K and ₹1L as I say each amount. Keep the cards clear of my face and leave the bottom 15% for subtitles. If you cannot inspect the audio, ask for timestamps.
+
+**Explain a detail**
+
+> Use 026 Dotted Explainer from 2 to 5 seconds. Point the line at the product in my left hand and label it “Wireless mic”. Show a still at the midpoint so I can check placement.
+
+**Build a planned effect**
+
+> Prototype 028 Sticky Notes in a copy of studio.html. Reveal three notes in sequence with “Mon · Teach”, “Wed · Demo” and “Fri · Q&A”. Keep all existing presets working. Report what you could test.
+
+## Effect index
+
+**Bold** entries have a browser prototype. All other entries are planned. Search by ID or name with Ctrl+F or ⌘F.
+
+### Camera and movement
+
+- **001 · Impact Zoom**
+- **002 · Cinematic Drift**
+- 003 · Snap Back
+- 004 · Focus Shift
+- 005 · Documentary Shake
+- 006 · Digital Dolly
+- 007 · Rhythm Zoom
+- 008 · Speaker Follow
+- 009 · Perspective Tilt
+- 010 · Vertigo Push
 
 ### Subject and depth
 
-- 011 · depth-headline
-- 012 · palm-display
-- 013 · shoulder-bubbles
-- 014 · portrait-outline
-- 015 · echo-body
-- 016 · colour-isolation
-- 017 · human-cutout
-- 018 · depth-layers
-- 019 · moving-shadow
-- 020 · background-collapse
+- 011 · Depth Headline
+- 012 · Palm Display
+- 013 · Shoulder Bubbles
+- 014 · Portrait Outline
+- 015 · Echo Body
+- 016 · Colour Isolation
+- 017 · Human Cutout
+- 018 · Depth Layers
+- 019 · Moving Shadow
+- 020 · Background Collapse
 
 ### Motion graphics
 
-- 021 · icon-constellation
-- 022 · gravity-cards
-- 023 · magnetic-assembly
-- 024 · glass-panels
-- 025 · bento-expand
-- **026 · dotted-explainer**
-- 027 · radial-menu
-- 028 · sticky-notes
-- 029 · spring-stack
-- 030 · infinite-canvas
+- 021 · Icon Constellation
+- 022 · Gravity Cards
+- 023 · Magnetic Assembly
+- 024 · Glass Panels
+- 025 · Bento Expand
+- **026 · Dotted Explainer**
+- 027 · Radial Menu
+- 028 · Sticky Notes
+- 029 · Spring Stack
+- 030 · Infinite Canvas
 
-### Typography
+### Kinetic typography
 
-- **031 · word-impact**
-- 032 · letter-scramble
-- **033 · typewriter-pro**
-- 034 · liquid-text
-- 035 · word-replacement
-- 036 · video-in-text
-- **037 · marker-sweep**
-- 038 · extruded-title
-- 039 · perspective-wall
-- 040 · editorial-reveal
+- **031 · Word Impact**
+- 032 · Letter Scramble
+- **033 · Typewriter Pro**
+- 034 · Liquid Text
+- 035 · Word Replacement
+- 036 · Video in Text
+- **037 · Marker Sweep**
+- 038 · Extruded Title
+- 039 · Perspective Wall
+- 040 · Editorial Reveal
 
-### Social interfaces
+### Social media and interfaces
 
-- 041 · dm-conversation
-- 042 · search-journey
-- 043 · ai-response
-- 044 · phone-showcase
-- 045 · website-tour
-- 046 · audience-reactions
-- 047 · notification-storm
-- 048 · cursor-demo
-- 049 · profile-transformation
-- 050 · carousel-preview
+- 041 · DM Conversation
+- 042 · Search Journey
+- 043 · AI Response
+- 044 · Phone Showcase
+- 045 · Website Tour
+- 046 · Audience Reactions
+- 047 · Notification Storm
+- 048 · Cursor Demo
+- 049 · Profile Transformation
+- 050 · Carousel Preview
 
-### Data
+### Data visualisation
 
-- **051 · revenue-counter**
-- 052 · growth-curve
-- 053 · bar-race
-- 054 · donut-breakdown
-- 055 · conversion-funnel
-- 056 · metric-dashboard
-- 057 · global-reach
-- 058 · journey-timeline
-- **059 · percentage-ring**
-- 060 · comparison-table
+- **051 · Revenue Counter**
+- 052 · Growth Curve
+- 053 · Bar Race
+- 054 · Donut Breakdown
+- 055 · Conversion Funnel
+- 056 · Metric Dashboard
+- 057 · Global Reach
+- 058 · Journey Timeline
+- **059 · Percentage Ring**
+- 060 · Comparison Table
 
 ### Transitions
 
-- 061 · hand-swipe
-- 062 · paper-rip
-- 063 · lens-dive
-- 064 · whip-motion
-- 065 · ink-spread
-- 066 · light-burn
-- 067 · object-wipe
-- 068 · seamless-match
-- 069 · pixel-break
-- 070 · loop-return
+- 061 · Hand Swipe
+- 062 · Paper Rip
+- 063 · Lens Dive
+- 064 · Whip Motion
+- 065 · Ink Spread
+- 066 · Light Burn
+- 067 · Object Wipe
+- 068 · Seamless Match
+- 069 · Pixel Break
+- 070 · Loop Return
 
 ### Visual effects
 
-- 071 · triple-role
-- 072 · hologram-display
-- 073 · particle-form
-- 074 · energy-ring
-- 075 · comic-freeze
-- 076 · world-pause
-- 077 · digital-breakdown
-- 078 · mini-me
-- 079 · mirror-dimension
-- 080 · portal-window
+- 071 · Triple Role
+- 072 · Hologram Display
+- 073 · Particle Form
+- 074 · Energy Ring
+- 075 · Comic Freeze
+- 076 · World Pause
+- 077 · Digital Breakdown
+- 078 · Mini Me
+- 079 · Mirror Dimension
+- 080 · Portal Window
 
-### Marketing
+### Business and marketing
 
-- **081 · salary-ladder**
-- 082 · ad-spend-simulator
-- 083 · roi-calculator
-- 084 · customer-journey
-- 085 · automation-flow
-- 086 · brand-positioning
-- 087 · pricing-reveal
-- 088 · product-callout
-- 089 · case-study
-- 090 · business-ecosystem
+- **081 · Salary Ladder**
+- 082 · Ad Spend Simulator
+- 083 · ROI Calculator
+- 084 · Customer Journey
+- 085 · Automation Flow
+- 086 · Brand Positioning
+- 087 · Pricing Reveal
+- 088 · Product Callout
+- 089 · Case Study
+- 090 · Business Ecosystem
 
 ### Storytelling
 
-- 091 · myth-vs-fact
-- 092 · choose-your-side
-- 093 · thought-cloud
-- 094 · memory-window
-- 095 · decision-tree
-- 096 · expectation-reality
-- 097 · problem-solution
-- 098 · question-reveal
-- 099 · visual-metaphor
-- **100 · signature-finale**
+- 091 · Myth vs Fact
+- 092 · Choose Your Side
+- 093 · Thought Cloud
+- 094 · Memory Window
+- 095 · Decision Tree
+- 096 · Expectation Reality
+- 097 · Problem Solution
+- 098 · Question Reveal
+- 099 · Visual Metaphor
+- **100 · Signature Finale**
+
+## Feedback and contributions
+
+[Open an issue](https://github.com/sorav-jain/CHATGPT-CLAUDE-VIDEO-EFFECTS/issues) with the effect ID, browser, expected result and what happened. Use sample footage you have permission to share. For a new prototype, keep the existing ID, document its inputs and test it on both the sample card and a vertical clip.
+
+This independent Digital Scholar project has no affiliation with OpenAI or Anthropic. No reuse licence has been added. Please contact [Sorav Jain](https://www.instagram.com/soravjain/) before redistributing the code or artwork.
