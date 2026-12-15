@@ -79,11 +79,14 @@ def text(img, s, xy, size=64, kind="sans-bold", fill=WHITE, anchor="mm", max_w=N
     f = font(kind, size)
     fill = _rgba(fill, opacity)
     if shadow:
-        sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
-        ImageDraw.Draw(sh).text((xy[0], xy[1] + shadow * 0.4), s, font=f, fill=_rgba(shadow_fill, opacity),
+        l, tp, r, b = ImageDraw.Draw(img).textbbox((xy[0], xy[1] + shadow * 0.4), s, font=f, anchor=anchor, stroke_width=stroke)
+        pad = int(shadow * 3) + 2
+        ox, oy = int(l) - pad, int(tp) - pad
+        sh = Image.new("RGBA", (int(r - l) + pad * 2, int(b - tp) + pad * 2), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).text((xy[0] - ox, xy[1] + shadow * 0.4 - oy), s, font=f, fill=_rgba(shadow_fill, opacity),
                                 anchor=anchor, stroke_width=stroke, stroke_fill=_rgba(shadow_fill, opacity))
         sh = sh.filter(ImageFilter.GaussianBlur(shadow))
-        img.alpha_composite(sh)
+        _composite(img, sh, ox, oy)
     d = ImageDraw.Draw(img)
     if spacing:
         # manual letter spacing
@@ -93,6 +96,14 @@ def text(img, s, xy, size=64, kind="sans-bold", fill=WHITE, anchor="mm", max_w=N
             d.text((x, xy[1]), c, font=f, fill=fill, anchor="l" + anchor[1], stroke_width=stroke,
                    stroke_fill=_rgba(stroke_fill, opacity))
             x += text_size(c, kind, size)[0] + spacing
+        return size
+    if fill[3] < 255 or (stroke and _rgba(stroke_fill, opacity)[3] < 255):
+        l, tp, r, b = ImageDraw.Draw(img).textbbox(xy, s, font=f, anchor=anchor, stroke_width=stroke)
+        ox, oy = int(l) - 2, int(tp) - 2
+        tmp = Image.new("RGBA", (int(r - l) + 5, int(b - tp) + 5), (0, 0, 0, 0))
+        ImageDraw.Draw(tmp).text((xy[0] - ox, xy[1] - oy), s, font=f, fill=fill, anchor=anchor, stroke_width=stroke,
+                                 stroke_fill=_rgba(stroke_fill, opacity))
+        _composite(img, tmp, ox, oy)
         return size
     d.text(xy, s, font=f, fill=fill, anchor=anchor, stroke_width=stroke, stroke_fill=_rgba(stroke_fill, opacity))
     return size
@@ -113,10 +124,19 @@ def rounded(img, box, r=24, fill=INK, outline=None, width=0, opacity=1.0, shadow
         return
     if shadow:
         drop_shadow(img, box, r, shadow, opacity)
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((x0, y0, x1, y1), radius=min(r, (x1 - x0) / 2, (y1 - y0) / 2),
-                        fill=_rgba(fill, opacity) if fill is not None else None,
-                        outline=_rgba(outline, opacity) if outline else None, width=int(width))
+    fill_c = _rgba(fill, opacity) if fill is not None else None
+    line_c = _rgba(outline, opacity) if outline else None
+    if (fill_c and fill_c[3] < 255) or (line_c and line_c[3] < 255):
+        # ImageDraw replaces pixels; draw on a scratch tile and blend it so see-through fills don't punch holes
+        pad = int(width) + 2
+        ox, oy = int(math.floor(x0)) - pad, int(math.floor(y0)) - pad
+        tile = Image.new("RGBA", (int(math.ceil(x1)) - ox + pad, int(math.ceil(y1)) - oy + pad), (0, 0, 0, 0))
+        ImageDraw.Draw(tile).rounded_rectangle((x0 - ox, y0 - oy, x1 - ox, y1 - oy), radius=min(r, (x1 - x0) / 2, (y1 - y0) / 2),
+                                               fill=fill_c, outline=line_c, width=int(width))
+        _composite(img, tile, ox, oy)
+        return
+    ImageDraw.Draw(img).rounded_rectangle((x0, y0, x1, y1), radius=min(r, (x1 - x0) / 2, (y1 - y0) / 2),
+                                          fill=fill_c, outline=line_c, width=int(width))
 
 
 def drop_shadow(img, box, r=24, blur=18, opacity=1.0, offset=(0, 10), color=(0, 0, 0, 120)):
@@ -128,7 +148,7 @@ def drop_shadow(img, box, r=24, blur=18, opacity=1.0, offset=(0, 10), color=(0, 
     sh = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     ImageDraw.Draw(sh).rounded_rectangle((pad, pad, w - pad, h - pad), radius=r, fill=_rgba(color, opacity))
     sh = sh.filter(ImageFilter.GaussianBlur(blur))
-    img.alpha_composite(sh, (int(x0 - pad + offset[0]), int(y0 - pad + offset[1])), )
+    _composite(img, sh, int(x0 - pad + offset[0]), int(y0 - pad + offset[1]))
 
 
 def paste(img, sprite, xy, anchor="mm", opacity=1.0, scale=1.0, rotate=0.0):

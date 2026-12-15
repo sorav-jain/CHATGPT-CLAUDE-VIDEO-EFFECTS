@@ -332,9 +332,17 @@ class FX:
 
     def behind(self, layer, opacity=1.0, person=None):
         """Put a layer behind the speaker (in front of the background)."""
-        m = self.mask() if person is None else person
         top = blend(self.frame, layer, opacity)
-        self.frame = (self.frame * m[..., None] + top * (1 - m[..., None])).astype(np.uint8)
+        if top is self.frame:
+            return
+        m = self.mask() if person is None else person
+        diff = np.any(top != self.frame, axis=2)
+        ys, xs = np.nonzero(diff)
+        if not len(ys):
+            return
+        y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+        mm = m[y0:y1, x0:x1, None]
+        self.frame[y0:y1, x0:x1] = (self.frame[y0:y1, x0:x1] * mm + top[y0:y1, x0:x1] * (1 - mm)).astype(np.uint8)
 
     def person_only(self):
         """The speaker cut out as an RGBA PIL image."""
@@ -391,15 +399,40 @@ def hex_rgb(v):
 
 
 def blend(frame, layer, opacity=1.0):
-    """Alpha-composite an RGBA PIL layer (or numpy RGBA) over an RGB numpy frame."""
-    a = np.asarray(layer)
-    if a.shape[2] != 4:
-        return frame
+    """Alpha-composite an RGBA PIL layer (or numpy RGBA) over an RGB numpy frame.
+
+    Only the area that was actually drawn on is blended, which keeps sparse layers fast.
+    """
+    if isinstance(layer, Image.Image):
+        box = layer.getchannel("A").getbbox()
+        if not box:
+            return frame
+        a = np.asarray(layer.crop(box))
+    else:
+        a = np.asarray(layer)
+        if a.ndim != 3 or a.shape[2] != 4:
+            return frame
+        ys, xs = np.nonzero(a[..., 3])
+        if not len(ys):
+            return frame
+        box = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)
+        a = a[box[1]:box[3], box[0]:box[2]]
+    x0, y0, x1, y1 = box
     alpha = a[..., 3:4].astype(np.float32) * (opacity / 255.0)
-    if not alpha.any():
-        return frame
-    out = frame.astype(np.float32) * (1 - alpha) + a[..., :3].astype(np.float32) * alpha
-    return out.astype(np.uint8)
+    out = frame.copy()
+    region = out[y0:y1, x0:x1].astype(np.float32)
+    out[y0:y1, x0:x1] = (region * (1 - alpha) + a[..., :3].astype(np.float32) * alpha).astype(np.uint8)
+    return out
+
+
+_VIGNETTE = {}
+
+
+def _vignette(H, W):
+    if (H, W) not in _VIGNETTE:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        _VIGNETTE[(H, W)] = (1 - 0.55 * (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.75)) ** 2))[..., None]
+    return _VIGNETTE[(H, W)]
 
 
 def motion_blur(frame, amount, angle=0):
@@ -413,34 +446,58 @@ def motion_blur(frame, amount, angle=0):
     return cv2.filter2D(frame, -1, kern)
 
 
+def _lut(fn):
+    x = np.arange(256, dtype=np.float32) / 255.0
+    return (np.clip(fn(x), 0, 1) * 255).astype(np.uint8)
+
+
+_LUTS = {}
+
+
+def _channel_luts(look):
+    """Per-channel tone curves (R, G, B) for each look."""
+    if look not in _LUTS:
+        if look == "bw":
+            c = [_lut(lambda x: (x - .5) * 1.15 + .5)] * 3
+        elif look == "warm":
+            c = [_lut(lambda x: x * 1.08 + .02), _lut(lambda x: x + .01), _lut(lambda x: x * .88)]
+        elif look == "cool":
+            c = [_lut(lambda x: x * .9), _lut(lambda x: x), _lut(lambda x: x * 1.1)]
+        elif look == "pop":
+            c = [_lut(lambda x: (x - .5) * 1.12 + .5)] * 3
+        elif look == "film":
+            c = [_lut(lambda x: (x * .92 + .04) * 1.04), _lut(lambda x: x * .92 + .04), _lut(lambda x: (x * .92 + .04) * .94)]
+        else:  # moody
+            c = [_lut(lambda x, k=k: ((x - .5) * 1.2 + .46) * k) for k in (.95, .98, 1.05)]
+        _LUTS[look] = np.stack(c, 1)[:, None, :]  # (256, 1, 3) for cv2.LUT
+    return _LUTS[look]
+
+
 def grade(frame, look="moody", amount=1.0):
-    f = frame.astype(np.float32) / 255.0
-    if look == "bw":
-        g = f @ np.array([0.299, 0.587, 0.114], np.float32)
-        out = np.repeat(g[..., None], 3, 2)
-        out = np.clip((out - 0.5) * 1.15 + 0.5, 0, 1)
-    elif look == "warm":
-        out = np.clip(f * np.array([1.08, 1.0, 0.88]) + np.array([0.02, 0.01, 0]), 0, 1)
-    elif look == "cool":
-        out = np.clip(f * np.array([0.9, 1.0, 1.1]), 0, 1)
-    elif look == "pop":
-        g = f.mean(2, keepdims=True)
-        out = np.clip(g + (f - g) * 1.35, 0, 1)
-        out = np.clip((out - 0.5) * 1.12 + 0.5, 0, 1)
-    elif look == "film":
-        out = np.clip(f * 0.92 + 0.04, 0, 1)
-        out = out * np.array([1.04, 1.0, 0.94])
-        out = np.clip(out, 0, 1)
-    else:  # moody
-        g = f.mean(2, keepdims=True)
-        out = g + (f - g) * 0.75
-        out = np.clip((out - 0.5) * 1.2 + 0.46, 0, 1) * np.array([0.95, 0.98, 1.05])
-        H, W = f.shape[:2]
-        yy, xx = np.mgrid[0:H, 0:W]
-        v = 1 - 0.55 * (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.75)) ** 2)
-        out = np.clip(out * v[..., None], 0, 1)
-    out = f + (out - f) * amount
-    return (np.clip(out, 0, 1) * 255).astype(np.uint8)
+    """Colour looks: moody, bw, warm, cool, pop, film. amount 0..1 mixes with the original."""
+    if amount <= 0.01:
+        return frame
+    sat = {"bw": 0.0, "pop": 1.35, "moody": 0.75}.get(look)
+    out = frame
+    if sat is not None:
+        gray = cv2.cvtColor(cv2.cvtColor(frame, cv2.COLOR_RGB2GRAY), cv2.COLOR_GRAY2RGB)
+        out = cv2.addWeighted(frame, sat, gray, 1 - sat, 0)
+    out = cv2.LUT(out, _channel_luts(look))
+    if look == "moody":
+        out = cv2.multiply(out, _vignette8(*frame.shape[:2]), scale=1 / 255.0)
+    if amount < 0.99:
+        out = cv2.addWeighted(frame, 1 - amount, out, amount, 0)
+    return out
+
+
+_V8 = {}
+
+
+def _vignette8(H, W):
+    if (H, W) not in _V8:
+        v = np.clip(_vignette(H, W), 0, 1)
+        _V8[(H, W)] = np.repeat((v * 255).astype(np.uint8), 3, 2)
+    return _V8[(H, W)]
 
 
 # --------------------------------------------------------------------------
