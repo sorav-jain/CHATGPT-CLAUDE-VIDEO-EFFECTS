@@ -55,16 +55,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 001 | `/motion100 impact-zoom` | **Impact Zoom**: A fast punch-in lands on your key word, then eases back | [Watch](assets/effects/001-impact-zoom.webp) |
-| 002 | `/motion100 cinematic-drift` | **Cinematic Drift**: A slow, steady camera drift adds film-like movement | [Watch](assets/effects/002-cinematic-drift.webp) |
-| 003 | `/motion100 snap-back` | **Snap Back**: The frame zooms out through layered borders, then snaps back to you | [Watch](assets/effects/003-snap-back.webp) |
-| 004 | `/motion100 focus-shift` | **Focus Shift**: Focus racks from a foreground object to you | [Watch](assets/effects/004-focus-shift.webp) |
-| 005 | `/motion100 documentary-shake` | **Documentary Shake**: Handheld shake with a REC frame for a raw, on-the-ground feel | [Watch](assets/effects/005-documentary-shake.webp) |
-| 006 | `/motion100 digital-dolly` | **Digital Dolly**: A virtual dolly push with a glowing grid behind you | [Watch](assets/effects/006-digital-dolly.webp) |
-| 007 | `/motion100 rhythm-zoom` | **Rhythm Zoom**: Pulsing zooms and a beat ring that move with the music | [Watch](assets/effects/007-rhythm-zoom.webp) |
-| 008 | `/motion100 speaker-follow` | **Speaker Follow**: Tracking brackets lock onto your face and the frame follows you | [Watch](assets/effects/008-speaker-follow.webp) |
-| 009 | `/motion100 perspective-tilt` | **Perspective Tilt**: The frame tilts in 3D for a dramatic angle | [Watch](assets/effects/009-perspective-tilt.webp) |
-| 010 | `/motion100 vertigo-push` | **Vertigo Push**: The background stretches away while you stay the same size | [Watch](assets/effects/010-vertigo-push.webp) |
+| 001 | `/motion100 impact-zoom` | **[Impact Zoom](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/impact-zoom/)**: A fast punch-in lands on your key word, then eases back | [Watch](assets/effects/001-impact-zoom.webp) |
+| 002 | `/motion100 cinematic-drift` | **[Cinematic Drift](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/cinematic-drift/)**: A slow, steady camera drift adds film-like movement | [Watch](assets/effects/002-cinematic-drift.webp) |
+| 003 | `/motion100 snap-back` | **[Snap Back](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/snap-back/)**: The frame zooms out through layered borders, then snaps back to you | [Watch](assets/effects/003-snap-back.webp) |
+| 004 | `/motion100 focus-shift` | **[Focus Shift](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/focus-shift/)**: Focus racks from a foreground object to you | [Watch](assets/effects/004-focus-shift.webp) |
+| 005 | `/motion100 documentary-shake` | **[Documentary Shake](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/documentary-shake/)**: Handheld shake with a REC frame for a raw, on-the-ground feel | [Watch](assets/effects/005-documentary-shake.webp) |
+| 006 | `/motion100 digital-dolly` | **[Digital Dolly](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/digital-dolly/)**: A virtual dolly push with a glowing grid behind you | [Watch](assets/effects/006-digital-dolly.webp) |
+| 007 | `/motion100 rhythm-zoom` | **[Rhythm Zoom](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/rhythm-zoom/)**: Pulsing zooms and a beat ring that move with the music | [Watch](assets/effects/007-rhythm-zoom.webp) |
+| 008 | `/motion100 speaker-follow` | **[Speaker Follow](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/speaker-follow/)**: Tracking brackets lock onto your face and the frame follows you | [Watch](assets/effects/008-speaker-follow.webp) |
+| 009 | `/motion100 perspective-tilt` | **[Perspective Tilt](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/perspective-tilt/)**: The frame tilts in 3D for a dramatic angle | [Watch](assets/effects/009-perspective-tilt.webp) |
+| 010 | `/motion100 vertigo-push` | **[Vertigo Push](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/vertigo-push/)**: The background stretches away while you stay the same size | [Watch](assets/effects/010-vertigo-push.webp) |
 
 ### 011–020 · Subject and depth
 
@@ -72,16 +72,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 011 | `/motion100 depth-headline` | **Depth Headline**: A giant headline sits behind you, with you in front | [Watch](assets/effects/011-depth-headline.webp) |
-| 012 | `/motion100 palm-display` | **Palm Display**: A glowing icon floats above your open hand | [Watch](assets/effects/012-palm-display.webp) |
-| 013 | `/motion100 shoulder-bubbles` | **Shoulder Bubbles**: Chat bubbles pop up around your shoulders | [Watch](assets/effects/013-shoulder-bubbles.webp) |
-| 014 | `/motion100 portrait-outline` | **Portrait Outline**: A clean white outline traces around you | [Watch](assets/effects/014-portrait-outline.webp) |
-| 015 | `/motion100 echo-body` | **Echo Body**: Ghost copies of you trail to the side | [Watch](assets/effects/015-echo-body.webp) |
-| 016 | `/motion100 colour-isolation` | **Colour Isolation**: The scene goes black and white and you stay in colour | [Watch](assets/effects/016-colour-isolation.webp) |
-| 017 | `/motion100 human-cutout` | **Human Cutout**: You pop out of the frame as a paper cut-out sticker | [Watch](assets/effects/017-human-cutout.webp) |
-| 018 | `/motion100 depth-layers` | **Depth Layers**: Floating orbs sit in front of and behind you | [Watch](assets/effects/018-depth-layers.webp) |
-| 019 | `/motion100 moving-shadow` | **Moving Shadow**: Your shadow moves on its own on the wall behind you | [Watch](assets/effects/019-moving-shadow.webp) |
-| 020 | `/motion100 background-collapse` | **Background Collapse**: The background spirals into a tunnel behind you | [Watch](assets/effects/020-background-collapse.webp) |
+| 011 | `/motion100 depth-headline` | **[Depth Headline](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/depth-headline/)**: A giant headline sits behind you, with you in front | [Watch](assets/effects/011-depth-headline.webp) |
+| 012 | `/motion100 palm-display` | **[Palm Display](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/palm-display/)**: A glowing icon floats above your open hand | [Watch](assets/effects/012-palm-display.webp) |
+| 013 | `/motion100 shoulder-bubbles` | **[Shoulder Bubbles](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/shoulder-bubbles/)**: Chat bubbles pop up around your shoulders | [Watch](assets/effects/013-shoulder-bubbles.webp) |
+| 014 | `/motion100 portrait-outline` | **[Portrait Outline](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/portrait-outline/)**: A clean white outline traces around you | [Watch](assets/effects/014-portrait-outline.webp) |
+| 015 | `/motion100 echo-body` | **[Echo Body](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/echo-body/)**: Ghost copies of you trail to the side | [Watch](assets/effects/015-echo-body.webp) |
+| 016 | `/motion100 colour-isolation` | **[Colour Isolation](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/colour-isolation/)**: The scene goes black and white and you stay in colour | [Watch](assets/effects/016-colour-isolation.webp) |
+| 017 | `/motion100 human-cutout` | **[Human Cutout](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/human-cutout/)**: You pop out of the frame as a paper cut-out sticker | [Watch](assets/effects/017-human-cutout.webp) |
+| 018 | `/motion100 depth-layers` | **[Depth Layers](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/depth-layers/)**: Floating orbs sit in front of and behind you | [Watch](assets/effects/018-depth-layers.webp) |
+| 019 | `/motion100 moving-shadow` | **[Moving Shadow](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/moving-shadow/)**: Your shadow moves on its own on the wall behind you | [Watch](assets/effects/019-moving-shadow.webp) |
+| 020 | `/motion100 background-collapse` | **[Background Collapse](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/background-collapse/)**: The background spirals into a tunnel behind you | [Watch](assets/effects/020-background-collapse.webp) |
 
 ### 021–030 · Motion graphics
 
@@ -89,16 +89,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 021 | `/motion100 icon-constellation` | **Icon Constellation**: App icons orbit your head on a dotted path | [Watch](assets/effects/021-icon-constellation.webp) |
-| 022 | `/motion100 gravity-cards` | **Gravity Cards**: Floating media cards drift around you | [Watch](assets/effects/022-gravity-cards.webp) |
-| 023 | `/motion100 magnetic-assembly` | **Magnetic Assembly**: Pieces fly in and snap together into a logo or icon | [Watch](assets/effects/023-magnetic-assembly.webp) |
-| 024 | `/motion100 glass-panels` | **Glass Panels**: Frosted glass charts float beside you | [Watch](assets/effects/024-glass-panels.webp) |
-| 025 | `/motion100 bento-expand` | **Bento Expand**: A bento grid of tiles expands from your hand | [Watch](assets/effects/025-bento-expand.webp) |
-| 026 | `/motion100 dotted-explainer` | **Dotted Explainer**: Dotted lines point to labels like "Voice" and "Style" | [Watch](assets/effects/026-dotted-explainer.webp) |
-| 027 | `/motion100 radial-menu` | **Radial Menu**: A circular menu of tools opens around your hands | [Watch](assets/effects/027-radial-menu.webp) |
-| 028 | `/motion100 sticky-notes` | **Sticky Notes**: Sticky notes with icons pin themselves around you | [Watch](assets/effects/028-sticky-notes.webp) |
-| 029 | `/motion100 spring-stack` | **Spring Stack**: Cards stack up with a springy bounce | [Watch](assets/effects/029-spring-stack.webp) |
-| 030 | `/motion100 infinite-canvas` | **Infinite Canvas**: A mind-map board of linked ideas spreads behind you | [Watch](assets/effects/030-infinite-canvas.webp) |
+| 021 | `/motion100 icon-constellation` | **[Icon Constellation](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/icon-constellation/)**: App icons orbit your head on a dotted path | [Watch](assets/effects/021-icon-constellation.webp) |
+| 022 | `/motion100 gravity-cards` | **[Gravity Cards](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/gravity-cards/)**: Floating media cards drift around you | [Watch](assets/effects/022-gravity-cards.webp) |
+| 023 | `/motion100 magnetic-assembly` | **[Magnetic Assembly](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/magnetic-assembly/)**: Pieces fly in and snap together into a logo or icon | [Watch](assets/effects/023-magnetic-assembly.webp) |
+| 024 | `/motion100 glass-panels` | **[Glass Panels](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/glass-panels/)**: Frosted glass charts float beside you | [Watch](assets/effects/024-glass-panels.webp) |
+| 025 | `/motion100 bento-expand` | **[Bento Expand](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/bento-expand/)**: A bento grid of tiles expands from your hand | [Watch](assets/effects/025-bento-expand.webp) |
+| 026 | `/motion100 dotted-explainer` | **[Dotted Explainer](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/dotted-explainer/)**: Dotted lines point to labels like "Voice" and "Style" | [Watch](assets/effects/026-dotted-explainer.webp) |
+| 027 | `/motion100 radial-menu` | **[Radial Menu](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/radial-menu/)**: A circular menu of tools opens around your hands | [Watch](assets/effects/027-radial-menu.webp) |
+| 028 | `/motion100 sticky-notes` | **[Sticky Notes](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/sticky-notes/)**: Sticky notes with icons pin themselves around you | [Watch](assets/effects/028-sticky-notes.webp) |
+| 029 | `/motion100 spring-stack` | **[Spring Stack](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/spring-stack/)**: Cards stack up with a springy bounce | [Watch](assets/effects/029-spring-stack.webp) |
+| 030 | `/motion100 infinite-canvas` | **[Infinite Canvas](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/infinite-canvas/)**: A mind-map board of linked ideas spreads behind you | [Watch](assets/effects/030-infinite-canvas.webp) |
 
 ### 031–040 · Kinetic typography
 
@@ -106,16 +106,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 031 | `/motion100 word-impact` | **Word Impact**: One bold word slams in with sparks | [Watch](assets/effects/031-word-impact.webp) |
-| 032 | `/motion100 letter-scramble` | **Letter Scramble**: Keyboard letters scatter and reform around your hands | [Watch](assets/effects/032-letter-scramble.webp) |
-| 033 | `/motion100 typewriter-pro` | **Typewriter Pro**: A typewriter types your line on screen | [Watch](assets/effects/033-typewriter-pro.webp) |
-| 034 | `/motion100 liquid-text` | **Liquid Text**: A word melts and drips like liquid | [Watch](assets/effects/034-liquid-text.webp) |
-| 035 | `/motion100 word-replacement` | **Word Replacement**: An old word is crossed out and a new one pops in | [Watch](assets/effects/035-word-replacement.webp) |
-| 036 | `/motion100 video-in-text` | **Video in Text**: Video plays inside the letters of a big word | [Watch](assets/effects/036-video-in-text.webp) |
-| 037 | `/motion100 marker-sweep` | **Marker Sweep**: A highlighter sweeps across your key phrase | [Watch](assets/effects/037-marker-sweep.webp) |
-| 038 | `/motion100 extruded-title` | **Extruded Title**: A 3D word stands up in front of you | [Watch](assets/effects/038-extruded-title.webp) |
-| 039 | `/motion100 perspective-wall` | **Perspective Wall**: Stacked words recede on a slanted wall beside you | [Watch](assets/effects/039-perspective-wall.webp) |
-| 040 | `/motion100 editorial-reveal` | **Editorial Reveal**: You appear on a magazine cover with headlines | [Watch](assets/effects/040-editorial-reveal.webp) |
+| 031 | `/motion100 word-impact` | **[Word Impact](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/word-impact/)**: One bold word slams in with sparks | [Watch](assets/effects/031-word-impact.webp) |
+| 032 | `/motion100 letter-scramble` | **[Letter Scramble](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/letter-scramble/)**: Keyboard letters scatter and reform around your hands | [Watch](assets/effects/032-letter-scramble.webp) |
+| 033 | `/motion100 typewriter-pro` | **[Typewriter Pro](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/typewriter-pro/)**: A typewriter types your line on screen | [Watch](assets/effects/033-typewriter-pro.webp) |
+| 034 | `/motion100 liquid-text` | **[Liquid Text](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/liquid-text/)**: A word melts and drips like liquid | [Watch](assets/effects/034-liquid-text.webp) |
+| 035 | `/motion100 word-replacement` | **[Word Replacement](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/word-replacement/)**: An old word is crossed out and a new one pops in | [Watch](assets/effects/035-word-replacement.webp) |
+| 036 | `/motion100 video-in-text` | **[Video in Text](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/video-in-text/)**: Video plays inside the letters of a big word | [Watch](assets/effects/036-video-in-text.webp) |
+| 037 | `/motion100 marker-sweep` | **[Marker Sweep](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/marker-sweep/)**: A highlighter sweeps across your key phrase | [Watch](assets/effects/037-marker-sweep.webp) |
+| 038 | `/motion100 extruded-title` | **[Extruded Title](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/extruded-title/)**: A 3D word stands up in front of you | [Watch](assets/effects/038-extruded-title.webp) |
+| 039 | `/motion100 perspective-wall` | **[Perspective Wall](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/perspective-wall/)**: Stacked words recede on a slanted wall beside you | [Watch](assets/effects/039-perspective-wall.webp) |
+| 040 | `/motion100 editorial-reveal` | **[Editorial Reveal](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/editorial-reveal/)**: You appear on a magazine cover with headlines | [Watch](assets/effects/040-editorial-reveal.webp) |
 
 ### 041–050 · Social media and interfaces
 
@@ -123,16 +123,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 041 | `/motion100 dm-conversation` | **DM Conversation**: A DM chat thread pops up message by message | [Watch](assets/effects/041-dm-conversation.webp) |
-| 042 | `/motion100 search-journey` | **Search Journey**: A search bar types your query | [Watch](assets/effects/042-search-journey.webp) |
-| 043 | `/motion100 ai-response` | **AI Response**: A prompt and an AI answer card appear beside you | [Watch](assets/effects/043-ai-response.webp) |
-| 044 | `/motion100 phone-showcase` | **Phone Showcase**: A phone screen with apps floats beside you | [Watch](assets/effects/044-phone-showcase.webp) |
-| 045 | `/motion100 website-tour` | **Website Tour**: A browser window shows a site you're talking about | [Watch](assets/effects/045-website-tour.webp) |
-| 046 | `/motion100 audience-reactions` | **Audience Reactions**: Comment and like cards stream in | [Watch](assets/effects/046-audience-reactions.webp) |
-| 047 | `/motion100 notification-storm` | **Notification Storm**: Notification badges burst in around a bell | [Watch](assets/effects/047-notification-storm.webp) |
-| 048 | `/motion100 cursor-demo` | **Cursor Demo**: A cursor clicks a "Get started" button | [Watch](assets/effects/048-cursor-demo.webp) |
-| 049 | `/motion100 profile-transformation` | **Profile Transformation**: A before-and-after profile card comparison | [Watch](assets/effects/049-profile-transformation.webp) |
-| 050 | `/motion100 carousel-preview` | **Carousel Preview**: Carousel slides swipe beside you | [Watch](assets/effects/050-carousel-preview.webp) |
+| 041 | `/motion100 dm-conversation` | **[DM Conversation](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/dm-conversation/)**: A DM chat thread pops up message by message | [Watch](assets/effects/041-dm-conversation.webp) |
+| 042 | `/motion100 search-journey` | **[Search Journey](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/search-journey/)**: A search bar types your query | [Watch](assets/effects/042-search-journey.webp) |
+| 043 | `/motion100 ai-response` | **[AI Response](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/ai-response/)**: A prompt and an AI answer card appear beside you | [Watch](assets/effects/043-ai-response.webp) |
+| 044 | `/motion100 phone-showcase` | **[Phone Showcase](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/phone-showcase/)**: A phone screen with apps floats beside you | [Watch](assets/effects/044-phone-showcase.webp) |
+| 045 | `/motion100 website-tour` | **[Website Tour](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/website-tour/)**: A browser window shows a site you're talking about | [Watch](assets/effects/045-website-tour.webp) |
+| 046 | `/motion100 audience-reactions` | **[Audience Reactions](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/audience-reactions/)**: Comment and like cards stream in | [Watch](assets/effects/046-audience-reactions.webp) |
+| 047 | `/motion100 notification-storm` | **[Notification Storm](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/notification-storm/)**: Notification badges burst in around a bell | [Watch](assets/effects/047-notification-storm.webp) |
+| 048 | `/motion100 cursor-demo` | **[Cursor Demo](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/cursor-demo/)**: A cursor clicks a "Get started" button | [Watch](assets/effects/048-cursor-demo.webp) |
+| 049 | `/motion100 profile-transformation` | **[Profile Transformation](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/profile-transformation/)**: A before-and-after profile card comparison | [Watch](assets/effects/049-profile-transformation.webp) |
+| 050 | `/motion100 carousel-preview` | **[Carousel Preview](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/carousel-preview/)**: Carousel slides swipe beside you | [Watch](assets/effects/050-carousel-preview.webp) |
 
 ### 051–060 · Data visualisation
 
@@ -140,16 +140,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 051 | `/motion100 revenue-counter` | **Revenue Counter**: A rupee amount counts up from zero | [Watch](assets/effects/051-revenue-counter.webp) |
-| 052 | `/motion100 growth-curve` | **Growth Curve**: A glowing line chart climbs upward | [Watch](assets/effects/052-growth-curve.webp) |
-| 053 | `/motion100 bar-race` | **Bar Race**: Ranked bars grow and race to their values | [Watch](assets/effects/053-bar-race.webp) |
-| 054 | `/motion100 donut-breakdown` | **Donut Breakdown**: A donut chart fills in with percentages | [Watch](assets/effects/054-donut-breakdown.webp) |
-| 055 | `/motion100 conversion-funnel` | **Conversion Funnel**: A funnel narrows from leads to sales, with numbers | [Watch](assets/effects/055-conversion-funnel.webp) |
-| 056 | `/motion100 metric-dashboard` | **Metric Dashboard**: A dashboard of four key stats appears | [Watch](assets/effects/056-metric-dashboard.webp) |
-| 057 | `/motion100 global-reach` | **Global Reach**: A globe lights up with connections | [Watch](assets/effects/057-global-reach.webp) |
-| 058 | `/motion100 journey-timeline` | **Journey Timeline**: A map path shows your journey phase by phase | [Watch](assets/effects/058-journey-timeline.webp) |
-| 059 | `/motion100 percentage-ring` | **Percentage Ring**: A ring fills to your percentage | [Watch](assets/effects/059-percentage-ring.webp) |
-| 060 | `/motion100 comparison-table` | **Comparison Table**: A pricing or feature table with check marks | [Watch](assets/effects/060-comparison-table.webp) |
+| 051 | `/motion100 revenue-counter` | **[Revenue Counter](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/revenue-counter/)**: A rupee amount counts up from zero | [Watch](assets/effects/051-revenue-counter.webp) |
+| 052 | `/motion100 growth-curve` | **[Growth Curve](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/growth-curve/)**: A glowing line chart climbs upward | [Watch](assets/effects/052-growth-curve.webp) |
+| 053 | `/motion100 bar-race` | **[Bar Race](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/bar-race/)**: Ranked bars grow and race to their values | [Watch](assets/effects/053-bar-race.webp) |
+| 054 | `/motion100 donut-breakdown` | **[Donut Breakdown](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/donut-breakdown/)**: A donut chart fills in with percentages | [Watch](assets/effects/054-donut-breakdown.webp) |
+| 055 | `/motion100 conversion-funnel` | **[Conversion Funnel](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/conversion-funnel/)**: A funnel narrows from leads to sales, with numbers | [Watch](assets/effects/055-conversion-funnel.webp) |
+| 056 | `/motion100 metric-dashboard` | **[Metric Dashboard](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/metric-dashboard/)**: A dashboard of four key stats appears | [Watch](assets/effects/056-metric-dashboard.webp) |
+| 057 | `/motion100 global-reach` | **[Global Reach](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/global-reach/)**: A globe lights up with connections | [Watch](assets/effects/057-global-reach.webp) |
+| 058 | `/motion100 journey-timeline` | **[Journey Timeline](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/journey-timeline/)**: A map path shows your journey phase by phase | [Watch](assets/effects/058-journey-timeline.webp) |
+| 059 | `/motion100 percentage-ring` | **[Percentage Ring](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/percentage-ring/)**: A ring fills to your percentage | [Watch](assets/effects/059-percentage-ring.webp) |
+| 060 | `/motion100 comparison-table` | **[Comparison Table](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/comparison-table/)**: A pricing or feature table with check marks | [Watch](assets/effects/060-comparison-table.webp) |
 
 ### 061–070 · Transitions
 
@@ -157,16 +157,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 061 | `/motion100 hand-swipe` | **Hand Swipe**: Your hand swipe pushes the next scene in | [Watch](assets/effects/061-hand-swipe.webp) |
-| 062 | `/motion100 paper-rip` | **Paper Rip**: The frame tears like paper to reveal the next shot | [Watch](assets/effects/062-paper-rip.webp) |
-| 063 | `/motion100 lens-dive` | **Lens Dive**: The camera dives through a lens into the next shot | [Watch](assets/effects/063-lens-dive.webp) |
-| 064 | `/motion100 whip-motion` | **Whip Motion**: A fast whip pan with motion blur | [Watch](assets/effects/064-whip-motion.webp) |
-| 065 | `/motion100 ink-spread` | **Ink Spread**: Colourful ink floods in to change scenes | [Watch](assets/effects/065-ink-spread.webp) |
-| 066 | `/motion100 light-burn` | **Light Burn**: A film light leak burns to the next shot | [Watch](assets/effects/066-light-burn.webp) |
-| 067 | `/motion100 object-wipe` | **Object Wipe**: An object, such as a clapperboard, wipes across the frame | [Watch](assets/effects/067-object-wipe.webp) |
-| 068 | `/motion100 seamless-match` | **Seamless Match**: A match cut joins two shots in the same shape | [Watch](assets/effects/068-seamless-match.webp) |
-| 069 | `/motion100 pixel-break` | **Pixel Break**: The frame breaks into pixels and rebuilds | [Watch](assets/effects/069-pixel-break.webp) |
-| 070 | `/motion100 loop-return` | **Loop Return**: An arc of light carries the video back to its start | [Watch](assets/effects/070-loop-return.webp) |
+| 061 | `/motion100 hand-swipe` | **[Hand Swipe](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/hand-swipe/)**: Your hand swipe pushes the next scene in | [Watch](assets/effects/061-hand-swipe.webp) |
+| 062 | `/motion100 paper-rip` | **[Paper Rip](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/paper-rip/)**: The frame tears like paper to reveal the next shot | [Watch](assets/effects/062-paper-rip.webp) |
+| 063 | `/motion100 lens-dive` | **[Lens Dive](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/lens-dive/)**: The camera dives through a lens into the next shot | [Watch](assets/effects/063-lens-dive.webp) |
+| 064 | `/motion100 whip-motion` | **[Whip Motion](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/whip-motion/)**: A fast whip pan with motion blur | [Watch](assets/effects/064-whip-motion.webp) |
+| 065 | `/motion100 ink-spread` | **[Ink Spread](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/ink-spread/)**: Colourful ink floods in to change scenes | [Watch](assets/effects/065-ink-spread.webp) |
+| 066 | `/motion100 light-burn` | **[Light Burn](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/light-burn/)**: A film light leak burns to the next shot | [Watch](assets/effects/066-light-burn.webp) |
+| 067 | `/motion100 object-wipe` | **[Object Wipe](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/object-wipe/)**: An object, such as a clapperboard, wipes across the frame | [Watch](assets/effects/067-object-wipe.webp) |
+| 068 | `/motion100 seamless-match` | **[Seamless Match](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/seamless-match/)**: A match cut joins two shots in the same shape | [Watch](assets/effects/068-seamless-match.webp) |
+| 069 | `/motion100 pixel-break` | **[Pixel Break](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/pixel-break/)**: The frame breaks into pixels and rebuilds | [Watch](assets/effects/069-pixel-break.webp) |
+| 070 | `/motion100 loop-return` | **[Loop Return](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/loop-return/)**: An arc of light carries the video back to its start | [Watch](assets/effects/070-loop-return.webp) |
 
 ### 071–080 · Visual effects
 
@@ -174,16 +174,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 071 | `/motion100 triple-role` | **Triple Role**: Three copies of you share one frame | [Watch](assets/effects/071-triple-role.webp) |
-| 072 | `/motion100 hologram-display` | **Hologram Display**: A hologram dashboard rises from your hand | [Watch](assets/effects/072-hologram-display.webp) |
-| 073 | `/motion100 particle-form` | **Particle Form**: Half of you dissolves into glowing particles | [Watch](assets/effects/073-particle-form.webp) |
-| 074 | `/motion100 energy-ring` | **Energy Ring**: A ring of energy spins around you | [Watch](assets/effects/074-energy-ring.webp) |
-| 075 | `/motion100 comic-freeze` | **Comic Freeze**: A comic-book freeze frame with a "POW!" burst | [Watch](assets/effects/075-comic-freeze.webp) |
-| 076 | `/motion100 world-pause` | **World Pause**: Everything freezes mid-air while you keep moving | [Watch](assets/effects/076-world-pause.webp) |
-| 077 | `/motion100 digital-breakdown` | **Digital Breakdown**: You glitch into digital fragments | [Watch](assets/effects/077-digital-breakdown.webp) |
-| 078 | `/motion100 mini-me` | **Mini Me**: A tiny version of you stands on your palm | [Watch](assets/effects/078-mini-me.webp) |
-| 079 | `/motion100 mirror-dimension` | **Mirror Dimension**: Mirrored copies of you fold into a tunnel | [Watch](assets/effects/079-mirror-dimension.webp) |
-| 080 | `/motion100 portal-window` | **Portal Window**: A glowing portal opens onto another world | [Watch](assets/effects/080-portal-window.webp) |
+| 071 | `/motion100 triple-role` | **[Triple Role](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/triple-role/)**: Three copies of you share one frame | [Watch](assets/effects/071-triple-role.webp) |
+| 072 | `/motion100 hologram-display` | **[Hologram Display](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/hologram-display/)**: A hologram dashboard rises from your hand | [Watch](assets/effects/072-hologram-display.webp) |
+| 073 | `/motion100 particle-form` | **[Particle Form](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/particle-form/)**: Half of you dissolves into glowing particles | [Watch](assets/effects/073-particle-form.webp) |
+| 074 | `/motion100 energy-ring` | **[Energy Ring](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/energy-ring/)**: A ring of energy spins around you | [Watch](assets/effects/074-energy-ring.webp) |
+| 075 | `/motion100 comic-freeze` | **[Comic Freeze](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/comic-freeze/)**: A comic-book freeze frame with a "POW!" burst | [Watch](assets/effects/075-comic-freeze.webp) |
+| 076 | `/motion100 world-pause` | **[World Pause](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/world-pause/)**: Everything freezes mid-air while you keep moving | [Watch](assets/effects/076-world-pause.webp) |
+| 077 | `/motion100 digital-breakdown` | **[Digital Breakdown](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/digital-breakdown/)**: You glitch into digital fragments | [Watch](assets/effects/077-digital-breakdown.webp) |
+| 078 | `/motion100 mini-me` | **[Mini Me](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/mini-me/)**: A tiny version of you stands on your palm | [Watch](assets/effects/078-mini-me.webp) |
+| 079 | `/motion100 mirror-dimension` | **[Mirror Dimension](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/mirror-dimension/)**: Mirrored copies of you fold into a tunnel | [Watch](assets/effects/079-mirror-dimension.webp) |
+| 080 | `/motion100 portal-window` | **[Portal Window](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/portal-window/)**: A glowing portal opens onto another world | [Watch](assets/effects/080-portal-window.webp) |
 
 ### 081–090 · Business and marketing
 
@@ -191,16 +191,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 081 | `/motion100 salary-ladder` | **Salary Ladder**: Three salary cards climb like steps | [Watch](assets/effects/081-salary-ladder.webp) |
-| 082 | `/motion100 ad-spend-simulator` | **Ad Spend Simulator**: An ad dashboard shows budget, CTR and CPC | [Watch](assets/effects/082-ad-spend-simulator.webp) |
-| 083 | `/motion100 roi-calculator` | **ROI Calculator**: A calculator card works out return on investment | [Watch](assets/effects/083-roi-calculator.webp) |
-| 084 | `/motion100 customer-journey` | **Customer Journey**: A winding path maps the steps from seeing to buying | [Watch](assets/effects/084-customer-journey.webp) |
-| 085 | `/motion100 automation-flow` | **Automation Flow**: Connected app icons show an automated workflow | [Watch](assets/effects/085-automation-flow.webp) |
-| 086 | `/motion100 brand-positioning` | **Brand Positioning**: A target with brand values around it | [Watch](assets/effects/086-brand-positioning.webp) |
-| 087 | `/motion100 pricing-reveal` | **Pricing Reveal**: A box opens to reveal the price | [Watch](assets/effects/087-pricing-reveal.webp) |
-| 088 | `/motion100 product-callout` | **Product Callout**: Callout lines label a product's features | [Watch](assets/effects/088-product-callout.webp) |
-| 089 | `/motion100 case-study` | **Case Study**: A case study report card with a results graph | [Watch](assets/effects/089-case-study.webp) |
-| 090 | `/motion100 business-ecosystem` | **Business Ecosystem**: Linked icons show how a business fits together | [Watch](assets/effects/090-business-ecosystem.webp) |
+| 081 | `/motion100 salary-ladder` | **[Salary Ladder](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/salary-ladder/)**: Three salary cards climb like steps | [Watch](assets/effects/081-salary-ladder.webp) |
+| 082 | `/motion100 ad-spend-simulator` | **[Ad Spend Simulator](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/ad-spend-simulator/)**: An ad dashboard shows budget, CTR and CPC | [Watch](assets/effects/082-ad-spend-simulator.webp) |
+| 083 | `/motion100 roi-calculator` | **[ROI Calculator](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/roi-calculator/)**: A calculator card works out return on investment | [Watch](assets/effects/083-roi-calculator.webp) |
+| 084 | `/motion100 customer-journey` | **[Customer Journey](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/customer-journey/)**: A winding path maps the steps from seeing to buying | [Watch](assets/effects/084-customer-journey.webp) |
+| 085 | `/motion100 automation-flow` | **[Automation Flow](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/automation-flow/)**: Connected app icons show an automated workflow | [Watch](assets/effects/085-automation-flow.webp) |
+| 086 | `/motion100 brand-positioning` | **[Brand Positioning](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/brand-positioning/)**: A target with brand values around it | [Watch](assets/effects/086-brand-positioning.webp) |
+| 087 | `/motion100 pricing-reveal` | **[Pricing Reveal](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/pricing-reveal/)**: A box opens to reveal the price | [Watch](assets/effects/087-pricing-reveal.webp) |
+| 088 | `/motion100 product-callout` | **[Product Callout](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/product-callout/)**: Callout lines label a product's features | [Watch](assets/effects/088-product-callout.webp) |
+| 089 | `/motion100 case-study` | **[Case Study](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/case-study/)**: A case study report card with a results graph | [Watch](assets/effects/089-case-study.webp) |
+| 090 | `/motion100 business-ecosystem` | **[Business Ecosystem](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/business-ecosystem/)**: Linked icons show how a business fits together | [Watch](assets/effects/090-business-ecosystem.webp) |
 
 ### 091–100 · Storytelling
 
@@ -208,16 +208,16 @@ Ten categories, ten effects each. Every effect is a command. Each picture below 
 
 | ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 091 | `/motion100 myth-vs-fact` | **Myth vs Fact**: Myth and fact labels face off | [Watch](assets/effects/091-myth-vs-fact.webp) |
-| 092 | `/motion100 choose-your-side` | **Choose Your Side**: Two rival sides clash behind you | [Watch](assets/effects/092-choose-your-side.webp) |
-| 093 | `/motion100 thought-cloud` | **Thought Cloud**: A thought bubble with an idea appears above your head | [Watch](assets/effects/093-thought-cloud.webp) |
-| 094 | `/motion100 memory-window` | **Memory Window**: A memory plays in a floating window | [Watch](assets/effects/094-memory-window.webp) |
-| 095 | `/motion100 decision-tree` | **Decision Tree**: A flowchart branches to the right choice | [Watch](assets/effects/095-decision-tree.webp) |
-| 096 | `/motion100 expectation-reality` | **Expectation Reality**: Expectation and reality images side by side | [Watch](assets/effects/096-expectation-reality.webp) |
-| 097 | `/motion100 problem-solution` | **Problem Solution**: A problem maze leads to a solution | [Watch](assets/effects/097-problem-solution.webp) |
-| 098 | `/motion100 question-reveal` | **Question Reveal**: A giant question mark turns into an answer | [Watch](assets/effects/098-question-reveal.webp) |
-| 099 | `/motion100 visual-metaphor` | **Visual Metaphor**: An illustrated metaphor, such as a growing tree, explains your idea | [Watch](assets/effects/099-visual-metaphor.webp) |
-| 100 | `/motion100 signature-finale` | **Signature Finale**: A branded end card with your signature | [Watch](assets/effects/100-signature-finale.webp) |
+| 091 | `/motion100 myth-vs-fact` | **[Myth vs Fact](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/myth-vs-fact/)**: Myth and fact labels face off | [Watch](assets/effects/091-myth-vs-fact.webp) |
+| 092 | `/motion100 choose-your-side` | **[Choose Your Side](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/choose-your-side/)**: Two rival sides clash behind you | [Watch](assets/effects/092-choose-your-side.webp) |
+| 093 | `/motion100 thought-cloud` | **[Thought Cloud](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/thought-cloud/)**: A thought bubble with an idea appears above your head | [Watch](assets/effects/093-thought-cloud.webp) |
+| 094 | `/motion100 memory-window` | **[Memory Window](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/memory-window/)**: A memory plays in a floating window | [Watch](assets/effects/094-memory-window.webp) |
+| 095 | `/motion100 decision-tree` | **[Decision Tree](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/decision-tree/)**: A flowchart branches to the right choice | [Watch](assets/effects/095-decision-tree.webp) |
+| 096 | `/motion100 expectation-reality` | **[Expectation Reality](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/expectation-reality/)**: Expectation and reality images side by side | [Watch](assets/effects/096-expectation-reality.webp) |
+| 097 | `/motion100 problem-solution` | **[Problem Solution](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/problem-solution/)**: A problem maze leads to a solution | [Watch](assets/effects/097-problem-solution.webp) |
+| 098 | `/motion100 question-reveal` | **[Question Reveal](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/question-reveal/)**: A giant question mark turns into an answer | [Watch](assets/effects/098-question-reveal.webp) |
+| 099 | `/motion100 visual-metaphor` | **[Visual Metaphor](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/visual-metaphor/)**: An illustrated metaphor, such as a growing tree, explains your idea | [Watch](assets/effects/099-visual-metaphor.webp) |
+| 100 | `/motion100 signature-finale` | **[Signature Finale](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/signature-finale/)**: A branded end card with your signature | [Watch](assets/effects/100-signature-finale.webp) |
 <!-- effects:end -->
 
 The original AI concept art for all 100 effects is in [Motion100.svg](Motion100.svg).

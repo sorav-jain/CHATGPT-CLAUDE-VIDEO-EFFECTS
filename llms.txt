@@ -1,0 +1,133 @@
+# Motion 100: 100 free AI video effects for Claude Code and OpenAI Codex
+
+> Free, open video effects for Instagram Reels, YouTube Shorts and TikTok by Sorav Jain (GitHub @sorav-jain, Instagram @soravjain) and Digital Scholar. Install once, drop a talking-head video into Claude Code or Codex, and type /motion100 with an effect name or ID. It renders a finished MP4 on the user's computer, keeps the original audio, tracks the face and can place graphics behind the speaker.
+
+Install: `git clone https://github.com/sorav-jain/CHATGPT-CLAUDE-VIDEO-EFFECTS ~/.claude/skills/motion100` (Codex: `~/.codex/skills/motion100`).
+
+## Pages
+
+- [Home and all 100 effects](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/)
+- [Browser studio: 10 live previews](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/studio.html)
+- [Source code and README](https://github.com/sorav-jain/CHATGPT-CLAUDE-VIDEO-EFFECTS)
+
+## Effects
+
+### Camera and movement
+- [001 Impact Zoom](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/impact-zoom/): A fast punch-in lands on your key word, then eases back. Command: `/motion100 impact-zoom`
+- [002 Cinematic Drift](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/cinematic-drift/): A slow, steady camera drift adds film-like movement. Command: `/motion100 cinematic-drift`
+- [003 Snap Back](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/snap-back/): The frame zooms out through layered borders, then snaps back to you. Command: `/motion100 snap-back`
+- [004 Focus Shift](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/focus-shift/): Focus racks from a foreground object to you. Command: `/motion100 focus-shift`
+- [005 Documentary Shake](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/documentary-shake/): Handheld shake with a REC frame for a raw, on-the-ground feel. Command: `/motion100 documentary-shake`
+- [006 Digital Dolly](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/digital-dolly/): A virtual dolly push with a glowing grid behind you. Command: `/motion100 digital-dolly`
+- [007 Rhythm Zoom](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/rhythm-zoom/): Pulsing zooms and a beat ring that move with the music. Command: `/motion100 rhythm-zoom`
+- [008 Speaker Follow](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/speaker-follow/): Tracking brackets lock onto your face and the frame follows you. Command: `/motion100 speaker-follow`
+- [009 Perspective Tilt](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/perspective-tilt/): The frame tilts in 3D for a dramatic angle. Command: `/motion100 perspective-tilt`
+- [010 Vertigo Push](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/vertigo-push/): The background stretches away while you stay the same size. Command: `/motion100 vertigo-push`
+
+### Subject and depth
+- [011 Depth Headline](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/depth-headline/): A giant headline sits behind you, with you in front. Command: `/motion100 depth-headline`
+- [012 Palm Display](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/palm-display/): A glowing icon floats above your open hand. Command: `/motion100 palm-display`
+- [013 Shoulder Bubbles](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/shoulder-bubbles/): Chat bubbles pop up around your shoulders. Command: `/motion100 shoulder-bubbles`
+- [014 Portrait Outline](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/portrait-outline/): A clean white outline traces around you. Command: `/motion100 portrait-outline`
+- [015 Echo Body](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/echo-body/): Ghost copies of you trail to the side. Command: `/motion100 echo-body`
+- [016 Colour Isolation](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/colour-isolation/): The scene goes black and white and you stay in colour. Command: `/motion100 colour-isolation`
+- [017 Human Cutout](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/human-cutout/): You pop out of the frame as a paper cut-out sticker. Command: `/motion100 human-cutout`
+- [018 Depth Layers](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/depth-layers/): Floating orbs sit in front of and behind you. Command: `/motion100 depth-layers`
+- [019 Moving Shadow](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/moving-shadow/): Your shadow moves on its own on the wall behind you. Command: `/motion100 moving-shadow`
+- [020 Background Collapse](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/background-collapse/): The background spirals into a tunnel behind you. Command: `/motion100 background-collapse`
+
+### Motion graphics
+- [021 Icon Constellation](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/icon-constellation/): App icons orbit your head on a dotted path. Command: `/motion100 icon-constellation`
+- [022 Gravity Cards](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/gravity-cards/): Floating media cards drift around you. Command: `/motion100 gravity-cards`
+- [023 Magnetic Assembly](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/magnetic-assembly/): Pieces fly in and snap together into a logo or icon. Command: `/motion100 magnetic-assembly`
+- [024 Glass Panels](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/glass-panels/): Frosted glass charts float beside you. Command: `/motion100 glass-panels`
+- [025 Bento Expand](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/bento-expand/): A bento grid of tiles expands from your hand. Command: `/motion100 bento-expand`
+- [026 Dotted Explainer](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/dotted-explainer/): Dotted lines point to labels like "Voice" and "Style". Command: `/motion100 dotted-explainer`
+- [027 Radial Menu](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/radial-menu/): A circular menu of tools opens around your hands. Command: `/motion100 radial-menu`
+- [028 Sticky Notes](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/sticky-notes/): Sticky notes with icons pin themselves around you. Command: `/motion100 sticky-notes`
+- [029 Spring Stack](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/spring-stack/): Cards stack up with a springy bounce. Command: `/motion100 spring-stack`
+- [030 Infinite Canvas](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/infinite-canvas/): A mind-map board of linked ideas spreads behind you. Command: `/motion100 infinite-canvas`
+
+### Kinetic typography
+- [031 Word Impact](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/word-impact/): One bold word slams in with sparks. Command: `/motion100 word-impact`
+- [032 Letter Scramble](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/letter-scramble/): Keyboard letters scatter and reform around your hands. Command: `/motion100 letter-scramble`
+- [033 Typewriter Pro](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/typewriter-pro/): A typewriter types your line on screen. Command: `/motion100 typewriter-pro`
+- [034 Liquid Text](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/liquid-text/): A word melts and drips like liquid. Command: `/motion100 liquid-text`
+- [035 Word Replacement](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/word-replacement/): An old word is crossed out and a new one pops in. Command: `/motion100 word-replacement`
+- [036 Video in Text](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/video-in-text/): Video plays inside the letters of a big word. Command: `/motion100 video-in-text`
+- [037 Marker Sweep](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/marker-sweep/): A highlighter sweeps across your key phrase. Command: `/motion100 marker-sweep`
+- [038 Extruded Title](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/extruded-title/): A 3D word stands up in front of you. Command: `/motion100 extruded-title`
+- [039 Perspective Wall](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/perspective-wall/): Stacked words recede on a slanted wall beside you. Command: `/motion100 perspective-wall`
+- [040 Editorial Reveal](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/editorial-reveal/): You appear on a magazine cover with headlines. Command: `/motion100 editorial-reveal`
+
+### Social media and interfaces
+- [041 DM Conversation](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/dm-conversation/): A DM chat thread pops up message by message Command: `/motion100 dm-conversation`
+- [042 Search Journey](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/search-journey/): A search bar types your query Command: `/motion100 search-journey`
+- [043 AI Response](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/ai-response/): A prompt and an AI answer card appear beside you Command: `/motion100 ai-response`
+- [044 Phone Showcase](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/phone-showcase/): A phone screen with apps floats beside you Command: `/motion100 phone-showcase`
+- [045 Website Tour](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/website-tour/): A browser window shows a site you're talking about Command: `/motion100 website-tour`
+- [046 Audience Reactions](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/audience-reactions/): Comment and like cards stream in Command: `/motion100 audience-reactions`
+- [047 Notification Storm](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/notification-storm/): Notification badges burst in around a bell Command: `/motion100 notification-storm`
+- [048 Cursor Demo](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/cursor-demo/): A cursor clicks a "Get started" button Command: `/motion100 cursor-demo`
+- [049 Profile Transformation](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/profile-transformation/): A before-and-after profile card comparison Command: `/motion100 profile-transformation`
+- [050 Carousel Preview](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/carousel-preview/): Carousel slides swipe beside you Command: `/motion100 carousel-preview`
+
+### Data visualisation
+- [051 Revenue Counter](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/revenue-counter/): A rupee amount counts up from zero. Command: `/motion100 revenue-counter`
+- [052 Growth Curve](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/growth-curve/): A glowing line chart climbs upward Command: `/motion100 growth-curve`
+- [053 Bar Race](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/bar-race/): Ranked bars grow and race to their values Command: `/motion100 bar-race`
+- [054 Donut Breakdown](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/donut-breakdown/): A donut chart fills in with percentages Command: `/motion100 donut-breakdown`
+- [055 Conversion Funnel](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/conversion-funnel/): A funnel narrows from leads to sales, with numbers Command: `/motion100 conversion-funnel`
+- [056 Metric Dashboard](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/metric-dashboard/): A dashboard of four key stats appears Command: `/motion100 metric-dashboard`
+- [057 Global Reach](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/global-reach/): A globe lights up with connections Command: `/motion100 global-reach`
+- [058 Journey Timeline](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/journey-timeline/): A map path shows your journey phase by phase Command: `/motion100 journey-timeline`
+- [059 Percentage Ring](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/percentage-ring/): A ring fills to your percentage. Command: `/motion100 percentage-ring`
+- [060 Comparison Table](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/comparison-table/): A pricing or feature table with check marks Command: `/motion100 comparison-table`
+
+### Transitions
+- [061 Hand Swipe](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/hand-swipe/): Your hand swipe pushes the next scene in. Command: `/motion100 hand-swipe`
+- [062 Paper Rip](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/paper-rip/): The frame tears like paper to reveal the next shot. Command: `/motion100 paper-rip`
+- [063 Lens Dive](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/lens-dive/): The camera dives through a lens into the next shot. Command: `/motion100 lens-dive`
+- [064 Whip Motion](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/whip-motion/): A fast whip pan with motion blur. Command: `/motion100 whip-motion`
+- [065 Ink Spread](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/ink-spread/): Colourful ink floods in to change scenes. Command: `/motion100 ink-spread`
+- [066 Light Burn](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/light-burn/): A film light leak burns to the next shot. Command: `/motion100 light-burn`
+- [067 Object Wipe](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/object-wipe/): An object, such as a clapperboard, wipes across the frame. Command: `/motion100 object-wipe`
+- [068 Seamless Match](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/seamless-match/): A match cut joins two shots in the same shape. Command: `/motion100 seamless-match`
+- [069 Pixel Break](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/pixel-break/): The frame breaks into pixels and rebuilds. Command: `/motion100 pixel-break`
+- [070 Loop Return](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/loop-return/): An arc of light carries the video back to its start. Command: `/motion100 loop-return`
+
+### Visual effects
+- [071 Triple Role](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/triple-role/): Three copies of you share one frame. Command: `/motion100 triple-role`
+- [072 Hologram Display](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/hologram-display/): A hologram dashboard rises from your hand. Command: `/motion100 hologram-display`
+- [073 Particle Form](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/particle-form/): Half of you dissolves into glowing particles. Command: `/motion100 particle-form`
+- [074 Energy Ring](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/energy-ring/): A ring of energy spins around you. Command: `/motion100 energy-ring`
+- [075 Comic Freeze](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/comic-freeze/): A comic-book freeze frame with a "POW!" burst. Command: `/motion100 comic-freeze`
+- [076 World Pause](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/world-pause/): Everything freezes mid-air while you keep moving. Command: `/motion100 world-pause`
+- [077 Digital Breakdown](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/digital-breakdown/): You glitch into digital fragments. Command: `/motion100 digital-breakdown`
+- [078 Mini Me](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/mini-me/): A tiny version of you stands on your palm. Command: `/motion100 mini-me`
+- [079 Mirror Dimension](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/mirror-dimension/): Mirrored copies of you fold into a tunnel. Command: `/motion100 mirror-dimension`
+- [080 Portal Window](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/portal-window/): A glowing portal opens onto another world. Command: `/motion100 portal-window`
+
+### Business and marketing
+- [081 Salary Ladder](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/salary-ladder/): Three salary cards climb like steps. Command: `/motion100 salary-ladder`
+- [082 Ad Spend Simulator](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/ad-spend-simulator/): An ad dashboard shows budget, CTR and CPC. Command: `/motion100 ad-spend-simulator`
+- [083 ROI Calculator](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/roi-calculator/): A calculator card works out return on investment. Command: `/motion100 roi-calculator`
+- [084 Customer Journey](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/customer-journey/): A winding path maps the steps from seeing to buying. Command: `/motion100 customer-journey`
+- [085 Automation Flow](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/automation-flow/): Connected app icons show an automated workflow. Command: `/motion100 automation-flow`
+- [086 Brand Positioning](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/brand-positioning/): A target with brand values around it. Command: `/motion100 brand-positioning`
+- [087 Pricing Reveal](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/pricing-reveal/): A box opens to reveal the price. Command: `/motion100 pricing-reveal`
+- [088 Product Callout](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/product-callout/): Callout lines label a product's features. Command: `/motion100 product-callout`
+- [089 Case Study](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/case-study/): A case study report card with a results graph. Command: `/motion100 case-study`
+- [090 Business Ecosystem](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/business-ecosystem/): Linked icons show how a business fits together. Command: `/motion100 business-ecosystem`
+
+### Storytelling
+- [091 Myth vs Fact](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/myth-vs-fact/): Myth and fact labels face off. Command: `/motion100 myth-vs-fact`
+- [092 Choose Your Side](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/choose-your-side/): Two rival sides clash behind you. Command: `/motion100 choose-your-side`
+- [093 Thought Cloud](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/thought-cloud/): A thought bubble with an idea appears above your head. Command: `/motion100 thought-cloud`
+- [094 Memory Window](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/memory-window/): A memory plays in a floating window. Command: `/motion100 memory-window`
+- [095 Decision Tree](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/decision-tree/): A flowchart branches to the right choice. Command: `/motion100 decision-tree`
+- [096 Expectation Reality](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/expectation-reality/): Expectation and reality images side by side. Command: `/motion100 expectation-reality`
+- [097 Problem Solution](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/problem-solution/): A problem maze leads to a solution. Command: `/motion100 problem-solution`
+- [098 Question Reveal](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/question-reveal/): A giant question mark turns into an answer. Command: `/motion100 question-reveal`
+- [099 Visual Metaphor](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/visual-metaphor/): An illustrated metaphor, such as a growing tree, explains your idea. Command: `/motion100 visual-metaphor`
+- [100 Signature Finale](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/signature-finale/): A branded end card with your signature. Command: `/motion100 signature-finale`

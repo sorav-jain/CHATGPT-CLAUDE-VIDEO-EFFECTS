@@ -42,7 +42,7 @@ def readme_block():
         out.append("|---|---|---|---|")
         for num, name, what in effects[c * 10:c * 10 + 10]:
             sl = slug(name)
-            out.append(f"| {num:03d} | `/motion100 {sl}` | **{name}**: {what} | [Watch](assets/effects/{num:03d}-{sl}.webp) |")
+            out.append(f"| {num:03d} | `/motion100 {sl}` | **[{name}](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/effects/{sl}/)**: {what} | [Watch](assets/effects/{num:03d}-{sl}.webp) |")
         out.append("")
     return "\n".join(out)
 
@@ -55,9 +55,9 @@ def html_block():
         for num, name, what in effects[c * 10:c * 10 + 10]:
             sl = slug(name)
             items.append(
-                f'<li id="e{num:03d}"><img src="assets/effects/{num:03d}-{sl}.webp" width="270" height="480" loading="lazy" '
+                f'<li id="e{num:03d}"><a href="effects/{sl}/"><img src="assets/effects/{num:03d}-{sl}.webp" width="270" height="480" loading="lazy" '
                 f'alt="{html.escape(name)} effect rendered on a talking-head video">'
-                f'<b>{num:03d} · {html.escape(name)}</b><span>{html.escape(what)}</span>'
+                f'<b>{num:03d} · {html.escape(name)}</b><span>{html.escape(what)}</span></a>'
                 f'<code>/motion100 {sl}</code></li>')
         out.append(
             f'    <article class="cat" id="{s}"><h3>{first:03d}–{first + 9:03d} · {title}</h3>'
