@@ -1,6 +1,8 @@
 # Motion 100 · Video effects for ChatGPT and Claude
 
-**Sorav Jain × Digital Scholar** · [Follow @soravjain on Instagram ↗](https://www.instagram.com/soravjain/)
+**Sorav Jain × Digital Scholar**
+
+> **An exhaustive AI video editing course is coming soon.** [Follow @soravjain on Instagram](https://www.instagram.com/soravjain/) for launch updates.
 
 Choose a visual idea for an Instagram Reel or YouTube Short, then use its ID to brief an editor or AI coding assistant. Try **10 browser prototypes** on your own footage. The other **90 concepts are planned**.
 
