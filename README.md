@@ -1,12 +1,12 @@
 # Motion 100 · Video effects for ChatGPT and Claude
 
-**Sorav Jain × Digital Scholar**
+**Sorav Jain × Digital Scholar** · Created by [@sorav-jain](https://github.com/sorav-jain) on GitHub · Follow [@soravjain](https://www.instagram.com/soravjain/) on Instagram
 
 > **An exhaustive AI video editing course is coming soon.** [Follow @soravjain on Instagram](https://www.instagram.com/soravjain/) for launch updates.
 
 Choose a visual idea for an Instagram Reel or YouTube Short, then use its ID to brief an editor or AI coding assistant. Try **10 browser prototypes** on your own footage. The other **90 concepts are planned**.
 
-[Get the swipe gallery](studio.html) · [Browse the index](#effect-index) · [Copy a prompt](#editing-prompts) · [View the poster](Motion100.svg)
+[Open the live studio](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/studio.html) · [Visit the website](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/) · [Browse the index](#effect-index) · [Copy a prompt](#editing-prompts) · [View the poster](Motion100.svg)
 
 [![Sorav Jain demonstrating 100 visual concepts, arranged in ten rows from camera movement to storytelling](Motion100.svg)](Motion100.svg)
 
@@ -14,7 +14,7 @@ Choose a visual idea for an Instagram Reel or YouTube Short, then use its ID to 
 
 ## Try a four-second preview
 
-1. Open [studio.html](studio.html) and select **Download raw file**. Open the downloaded file in Chrome.
+1. Open the [live studio](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/studio.html) on your phone or computer. To use it offline, open [studio.html](studio.html), select **Download raw file** and open the file in Chrome.
 2. The first panel shows all ten working previews. Swipe sideways, use the arrows or pick a category to browse ten cards at a time. Select a **Preview** card to load its animation. Cards marked **Planned** are visual references.
 3. Choose **081 · Salary Ladder**. Keep the demo card or select a local video. A vertical clip works best.
 4. Enter `₹20,000|₹50,000|₹1,00,000` and click **Replay from start**. The vertical bars separate the three labels.
@@ -177,4 +177,4 @@ Attach the studio file and any relevant footage in a coding workspace that can r
 
 [Open an issue](https://github.com/sorav-jain/CHATGPT-CLAUDE-VIDEO-EFFECTS/issues) with the effect ID, browser, expected result and what happened. Use sample footage you have permission to share. For a new prototype, keep the existing ID, document its inputs and test it on both the sample card and a vertical clip.
 
-This independent Digital Scholar project has no affiliation with OpenAI or Anthropic. No reuse licence has been added. Please contact [Sorav Jain](https://www.instagram.com/soravjain/) before redistributing the code or artwork.
+This independent Digital Scholar project has no affiliation with OpenAI or Anthropic. No reuse licence has been added. Please contact Sorav Jain ([@sorav-jain](https://github.com/sorav-jain) on GitHub, [@soravjain](https://www.instagram.com/soravjain/) on Instagram) before redistributing the code or artwork.

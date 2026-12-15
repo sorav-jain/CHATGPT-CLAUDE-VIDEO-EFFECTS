@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/sitemap.xml
