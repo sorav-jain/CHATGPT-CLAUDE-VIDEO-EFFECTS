@@ -72,15 +72,35 @@ def sheets(reg):
             w = d.textlength(text, font=font)
             d.text((x + (tw - w) / 2, y + th + 7), text, font=font, fill=(186, 255, 114))
         sheet.save(os.path.join(ROOT, "assets", "real", f"{c + 1:02d}-{cat}.webp"), quality=80)
+    # all 100 in one grid, and a six-effect hero for the website
+    stills = {s.id: os.path.join(ROOT, "assets", "effects", f"{s.id:03d}-{s.slug}.jpg") for s in reg.values()}
+    gw, gh = 135, 240
+    grid = Image.new("RGB", (gw * 10, gh * 10), (17, 17, 22))
+    for i in range(1, 101):
+        if os.path.exists(stills.get(i, "")):
+            grid.paste(Image.open(stills[i]).resize((gw, gh)), (((i - 1) % 10) * gw, ((i - 1) // 10) * gh))
+    grid.save(os.path.join(ROOT, "assets", "real", "all-100.webp"), quality=78)
+    hero = Image.new("RGB", (tw * 3, th * 2), (17, 17, 22))
+    for k, i in enumerate((81, 75, 71, 41, 40, 92)):
+        if os.path.exists(stills.get(i, "")):
+            hero.paste(Image.open(stills[i]).resize((tw, th)), ((k % 3) * tw, (k // 3) * th))
+    hero.save(os.path.join(ROOT, "assets", "real", "hero.webp"), quality=80)
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("clip")
+    ap.add_argument("clip", nargs="?")
+    ap.add_argument("--sheets-only", action="store_true", help="rebuild the sheets from existing previews")
     ap.add_argument("--only", help="comma-separated IDs")
     ap.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) // 2))
     a = ap.parse_args()
     reg = core.load_effects()
+    if a.sheets_only:
+        sheets(reg)
+        print("sheets written")
+        return
+    if not a.clip:
+        ap.error("give a clip")
     os.makedirs(os.path.join(ROOT, "assets", "effects"), exist_ok=True)
     todo = sorted(reg.values(), key=lambda s: s.id)
     if a.only:

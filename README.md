@@ -1,238 +1,262 @@
-# 100 AI Video Effects for ChatGPT and Claude
+# 100 AI Video Effects for Claude Code and ChatGPT Codex
 
-Free video effect ideas for Instagram Reels, YouTube Shorts and TikTok. Pick an effect, copy its ID into ChatGPT or Claude, and brief your edit in plain words. Ten effects already run live in your browser, on your phone or your computer.
+Free video effects for Instagram Reels, YouTube Shorts and TikTok. Drop your talking-head video into Claude Code or Codex, type `/motion100` and the effect you want. It renders a finished MP4 next to your original, with your audio kept.
 
 Created by [@sorav-jain](https://github.com/sorav-jain) on GitHub · Follow [@soravjain](https://www.instagram.com/soravjain/) on Instagram · **Sorav Jain × Digital Scholar**
 
 > **An exhaustive AI video editing course is coming soon.** [Follow @soravjain on Instagram](https://www.instagram.com/soravjain/) for launch updates.
 
-[![The 10 live effects running in the browser studio: Impact Zoom, Cinematic Drift, Dotted Explainer, Word Impact, Typewriter Pro, Marker Sweep, Revenue Counter, Percentage Ring, Salary Ladder and Signature Finale](assets/previews/live-previews.gif)](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/studio.html)
+![All 100 effects in ten categories, rendered by Motion 100 on a talking-head clip](assets/real/all-100.webp)
 
-*The 10 live effects, recorded from the browser studio on its demo card.*
+[Install](#install-one-line) · [Use it](#use-it) · [All 100 effects](#the-100-effects) · [Website](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/) · [Browser studio](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/studio.html)
 
-[Open the live studio](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/studio.html) · [Visit the website](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/) · [Browse all 100 effects](#the-100-effects) · [Copy a prompt](#use-it-with-chatgpt-or-claude)
+## Install (one line)
 
-## Try it in 10 seconds
+Open Terminal (or the terminal in Claude Code) and paste:
 
-1. Open the [live studio](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/studio.html) on your phone or computer.
-2. Swipe through the sets of ten and tap any card marked **Preview**.
-3. Choose **081 · Salary Ladder**, type `₹20,000|₹50,000|₹1,00,000` and tap **Replay from start**.
-4. To try it on your own footage, pick a local video. A vertical clip works best.
+```bash
+git clone https://github.com/sorav-jain/CHATGPT-CLAUDE-VIDEO-EFFECTS ~/.claude/skills/motion100
+```
 
-Your clip never leaves your device. There is no sign-up and no API key. The studio shows a muted 9:16 centre crop that loops every four seconds. It does not export MP4 files. For offline use, open [studio.html](studio.html), select **Download raw file** and open it in Chrome.
+Using **Codex** (OpenAI's coding agent)? Clone it into `~/.codex/skills/motion100` instead. On Windows (PowerShell), use `$HOME\.claude\skills\motion100`.
 
-## Use it with ChatGPT or Claude
+Restart Claude Code or Codex. That's it. In Codex, ask for it by name ("use motion100 to add…") if the slash command isn't offered.
 
-A good brief has five parts: **effect ID and name, timing, text, placement and what to avoid.** IDs are catalogue references, not built-in slash commands, so they work in any chat.
+> Not sure how? Open Claude Code and paste: **"Install the skill from github.com/sorav-jain/CHATGPT-CLAUDE-VIDEO-EFFECTS into ~/.claude/skills/motion100"**. It will do it for you.
 
-**Compare three salaries**
+## Use it
 
-> Adapt 081 Salary Ladder to reveal ₹20K, ₹50K and ₹1L as I say each amount. Keep the cards clear of my face and leave the bottom 15% for subtitles. If you cannot inspect the audio, ask me for timestamps.
+1. Open Claude Code or Codex.
+2. Drag your video into the chat.
+3. Type what you want:
 
-**Explain a product**
+```
+/motion100 impact-zoom when I say "stop"
+/motion100 salary-ladder from 3 to 7 seconds with ₹20K, ₹50K and ₹1L
+/motion100 081 at 4 seconds
+/motion100 myth-vs-fact: "AI will replace you" vs "People who use AI will replace people who don't"
+/motion100 signature-finale at the end with "Digital Scholar" and @soravjain
+```
 
-> Use 026 Dotted Explainer from 2 to 5 seconds. Point the line at the product in my left hand and label it "Wireless mic". Show me a still at the midpoint so I can check placement.
+The first time, it sets itself up in about a minute. It needs Python and `ffmpeg`, and installs them for you if they're missing.
 
-**Stack several effects**
+It checks a few frames first, fixes anything that covers your face, then renders `yourvideo_motion100.mp4` next to your original. Your audio stays as it was. Nothing is uploaded: everything runs on your computer.
 
-> Open with 001 Impact Zoom on "Stop", add 037 Marker Sweep on "human judgement" at 6 seconds, and end with 100 Signature Finale reading "Digital Scholar".
-
-**Build a planned effect**
-
-> Prototype 028 Sticky Notes in a copy of studio.html. Reveal three notes: "Mon · Teach", "Wed · Demo" and "Fri · Q&A". Keep all existing presets working and tell me what you tested.
-
-Attach `studio.html` and your footage when the chat can read files. ChatGPT and Claude can both write and run code for an edit, but results vary by plan and tool, so check every frame before you post.
+Stack effects in one go: *"Impact zoom on 'stop', then a DM conversation from 3 to 7 seconds, then comic freeze on 'boom'."*
 
 ## The 100 effects
 
-Ten categories, ten effects each. Effects marked **Live preview** run in the studio today. The others are planned, and the artwork shows the intended look. Search by ID or name with Ctrl+F or ⌘F.
+Ten categories, ten effects each. Every effect is a command. Each picture below is real output, rendered by Motion 100 on a talking-head clip. Tap **Watch** for the animated preview. Search by ID or name with Ctrl+F or ⌘F.
 
 <!-- effects:start -->
 ### 001–010 · Camera and movement
 
-![Camera and movement effects 001 to 010: concept art of Sorav Jain](assets/categories/01-camera-movement.webp)
+![Camera and movement effects 001 to 010, rendered by Motion 100 on a talking-head clip](assets/real/01-camera-movement.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 001 | `impact-zoom` | **Impact Zoom**: A fast punch-in lands on your key word, then eases back | **Live preview** |
-| 002 | `cinematic-drift` | **Cinematic Drift**: A slow, steady camera drift adds film-like movement | **Live preview** |
-| 003 | `snap-back` | **Snap Back**: The frame zooms out through layered borders, then snaps back to you | Planned |
-| 004 | `focus-shift` | **Focus Shift**: Focus racks from a foreground object to you | Planned |
-| 005 | `documentary-shake` | **Documentary Shake**: Handheld shake with a REC frame for a raw, on-the-ground feel | Planned |
-| 006 | `digital-dolly` | **Digital Dolly**: A virtual dolly push with a glowing grid behind you | Planned |
-| 007 | `rhythm-zoom` | **Rhythm Zoom**: Pulsing zooms and a beat ring that move with the music | Planned |
-| 008 | `speaker-follow` | **Speaker Follow**: Tracking brackets lock onto your face and the frame follows you | Planned |
-| 009 | `perspective-tilt` | **Perspective Tilt**: The frame tilts in 3D for a dramatic angle | Planned |
-| 010 | `vertigo-push` | **Vertigo Push**: The background stretches away while you stay the same size | Planned |
+| 001 | `/motion100 impact-zoom` | **Impact Zoom**: A fast punch-in lands on your key word, then eases back | [Watch](assets/effects/001-impact-zoom.webp) |
+| 002 | `/motion100 cinematic-drift` | **Cinematic Drift**: A slow, steady camera drift adds film-like movement | [Watch](assets/effects/002-cinematic-drift.webp) |
+| 003 | `/motion100 snap-back` | **Snap Back**: The frame zooms out through layered borders, then snaps back to you | [Watch](assets/effects/003-snap-back.webp) |
+| 004 | `/motion100 focus-shift` | **Focus Shift**: Focus racks from a foreground object to you | [Watch](assets/effects/004-focus-shift.webp) |
+| 005 | `/motion100 documentary-shake` | **Documentary Shake**: Handheld shake with a REC frame for a raw, on-the-ground feel | [Watch](assets/effects/005-documentary-shake.webp) |
+| 006 | `/motion100 digital-dolly` | **Digital Dolly**: A virtual dolly push with a glowing grid behind you | [Watch](assets/effects/006-digital-dolly.webp) |
+| 007 | `/motion100 rhythm-zoom` | **Rhythm Zoom**: Pulsing zooms and a beat ring that move with the music | [Watch](assets/effects/007-rhythm-zoom.webp) |
+| 008 | `/motion100 speaker-follow` | **Speaker Follow**: Tracking brackets lock onto your face and the frame follows you | [Watch](assets/effects/008-speaker-follow.webp) |
+| 009 | `/motion100 perspective-tilt` | **Perspective Tilt**: The frame tilts in 3D for a dramatic angle | [Watch](assets/effects/009-perspective-tilt.webp) |
+| 010 | `/motion100 vertigo-push` | **Vertigo Push**: The background stretches away while you stay the same size | [Watch](assets/effects/010-vertigo-push.webp) |
 
 ### 011–020 · Subject and depth
 
-![Subject and depth effects 011 to 020: concept art of Sorav Jain](assets/categories/02-subject-depth.webp)
+![Subject and depth effects 011 to 020, rendered by Motion 100 on a talking-head clip](assets/real/02-subject-depth.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 011 | `depth-headline` | **Depth Headline**: A giant headline sits behind you, with you in front | Planned |
-| 012 | `palm-display` | **Palm Display**: A glowing icon floats above your open hand | Planned |
-| 013 | `shoulder-bubbles` | **Shoulder Bubbles**: Chat bubbles pop up around your shoulders | Planned |
-| 014 | `portrait-outline` | **Portrait Outline**: A clean white outline traces around you | Planned |
-| 015 | `echo-body` | **Echo Body**: Ghost copies of you trail to the side | Planned |
-| 016 | `colour-isolation` | **Colour Isolation**: The scene goes black and white and you stay in colour | Planned |
-| 017 | `human-cutout` | **Human Cutout**: You pop out of the frame as a paper cut-out sticker | Planned |
-| 018 | `depth-layers` | **Depth Layers**: Floating orbs sit in front of and behind you | Planned |
-| 019 | `moving-shadow` | **Moving Shadow**: Your shadow moves on its own on the wall behind you | Planned |
-| 020 | `background-collapse` | **Background Collapse**: The background spirals into a tunnel behind you | Planned |
+| 011 | `/motion100 depth-headline` | **Depth Headline**: A giant headline sits behind you, with you in front | [Watch](assets/effects/011-depth-headline.webp) |
+| 012 | `/motion100 palm-display` | **Palm Display**: A glowing icon floats above your open hand | [Watch](assets/effects/012-palm-display.webp) |
+| 013 | `/motion100 shoulder-bubbles` | **Shoulder Bubbles**: Chat bubbles pop up around your shoulders | [Watch](assets/effects/013-shoulder-bubbles.webp) |
+| 014 | `/motion100 portrait-outline` | **Portrait Outline**: A clean white outline traces around you | [Watch](assets/effects/014-portrait-outline.webp) |
+| 015 | `/motion100 echo-body` | **Echo Body**: Ghost copies of you trail to the side | [Watch](assets/effects/015-echo-body.webp) |
+| 016 | `/motion100 colour-isolation` | **Colour Isolation**: The scene goes black and white and you stay in colour | [Watch](assets/effects/016-colour-isolation.webp) |
+| 017 | `/motion100 human-cutout` | **Human Cutout**: You pop out of the frame as a paper cut-out sticker | [Watch](assets/effects/017-human-cutout.webp) |
+| 018 | `/motion100 depth-layers` | **Depth Layers**: Floating orbs sit in front of and behind you | [Watch](assets/effects/018-depth-layers.webp) |
+| 019 | `/motion100 moving-shadow` | **Moving Shadow**: Your shadow moves on its own on the wall behind you | [Watch](assets/effects/019-moving-shadow.webp) |
+| 020 | `/motion100 background-collapse` | **Background Collapse**: The background spirals into a tunnel behind you | [Watch](assets/effects/020-background-collapse.webp) |
 
 ### 021–030 · Motion graphics
 
-![Motion graphics effects 021 to 030: concept art of Sorav Jain](assets/categories/03-motion-graphics.webp)
+![Motion graphics effects 021 to 030, rendered by Motion 100 on a talking-head clip](assets/real/03-motion-graphics.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 021 | `icon-constellation` | **Icon Constellation**: App icons orbit your head on a dotted path | Planned |
-| 022 | `gravity-cards` | **Gravity Cards**: Floating media cards drift around you | Planned |
-| 023 | `magnetic-assembly` | **Magnetic Assembly**: Pieces fly in and snap together into a logo or icon | Planned |
-| 024 | `glass-panels` | **Glass Panels**: Frosted glass charts float beside you | Planned |
-| 025 | `bento-expand` | **Bento Expand**: A bento grid of tiles expands from your hand | Planned |
-| 026 | `dotted-explainer` | **Dotted Explainer**: Dotted lines point to labels like "Voice" and "Style" | **Live preview** |
-| 027 | `radial-menu` | **Radial Menu**: A circular menu of tools opens around your hands | Planned |
-| 028 | `sticky-notes` | **Sticky Notes**: Sticky notes with icons pin themselves around you | Planned |
-| 029 | `spring-stack` | **Spring Stack**: Cards stack up with a springy bounce | Planned |
-| 030 | `infinite-canvas` | **Infinite Canvas**: A mind-map board of linked ideas spreads behind you | Planned |
+| 021 | `/motion100 icon-constellation` | **Icon Constellation**: App icons orbit your head on a dotted path | [Watch](assets/effects/021-icon-constellation.webp) |
+| 022 | `/motion100 gravity-cards` | **Gravity Cards**: Floating media cards drift around you | [Watch](assets/effects/022-gravity-cards.webp) |
+| 023 | `/motion100 magnetic-assembly` | **Magnetic Assembly**: Pieces fly in and snap together into a logo or icon | [Watch](assets/effects/023-magnetic-assembly.webp) |
+| 024 | `/motion100 glass-panels` | **Glass Panels**: Frosted glass charts float beside you | [Watch](assets/effects/024-glass-panels.webp) |
+| 025 | `/motion100 bento-expand` | **Bento Expand**: A bento grid of tiles expands from your hand | [Watch](assets/effects/025-bento-expand.webp) |
+| 026 | `/motion100 dotted-explainer` | **Dotted Explainer**: Dotted lines point to labels like "Voice" and "Style" | [Watch](assets/effects/026-dotted-explainer.webp) |
+| 027 | `/motion100 radial-menu` | **Radial Menu**: A circular menu of tools opens around your hands | [Watch](assets/effects/027-radial-menu.webp) |
+| 028 | `/motion100 sticky-notes` | **Sticky Notes**: Sticky notes with icons pin themselves around you | [Watch](assets/effects/028-sticky-notes.webp) |
+| 029 | `/motion100 spring-stack` | **Spring Stack**: Cards stack up with a springy bounce | [Watch](assets/effects/029-spring-stack.webp) |
+| 030 | `/motion100 infinite-canvas` | **Infinite Canvas**: A mind-map board of linked ideas spreads behind you | [Watch](assets/effects/030-infinite-canvas.webp) |
 
 ### 031–040 · Kinetic typography
 
-![Kinetic typography effects 031 to 040: concept art of Sorav Jain](assets/categories/04-kinetic-typography.webp)
+![Kinetic typography effects 031 to 040, rendered by Motion 100 on a talking-head clip](assets/real/04-kinetic-typography.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 031 | `word-impact` | **Word Impact**: One bold word slams in with sparks | **Live preview** |
-| 032 | `letter-scramble` | **Letter Scramble**: Keyboard letters scatter and reform around your hands | Planned |
-| 033 | `typewriter-pro` | **Typewriter Pro**: A typewriter types your line on screen | **Live preview** |
-| 034 | `liquid-text` | **Liquid Text**: A word melts and drips like liquid | Planned |
-| 035 | `word-replacement` | **Word Replacement**: An old word is crossed out and a new one pops in | Planned |
-| 036 | `video-in-text` | **Video in Text**: Video plays inside the letters of a big word | Planned |
-| 037 | `marker-sweep` | **Marker Sweep**: A highlighter sweeps across your key phrase | **Live preview** |
-| 038 | `extruded-title` | **Extruded Title**: A 3D word stands up in front of you | Planned |
-| 039 | `perspective-wall` | **Perspective Wall**: Stacked words recede on a slanted wall beside you | Planned |
-| 040 | `editorial-reveal` | **Editorial Reveal**: You appear on a magazine cover with headlines | Planned |
+| 031 | `/motion100 word-impact` | **Word Impact**: One bold word slams in with sparks | [Watch](assets/effects/031-word-impact.webp) |
+| 032 | `/motion100 letter-scramble` | **Letter Scramble**: Keyboard letters scatter and reform around your hands | [Watch](assets/effects/032-letter-scramble.webp) |
+| 033 | `/motion100 typewriter-pro` | **Typewriter Pro**: A typewriter types your line on screen | [Watch](assets/effects/033-typewriter-pro.webp) |
+| 034 | `/motion100 liquid-text` | **Liquid Text**: A word melts and drips like liquid | [Watch](assets/effects/034-liquid-text.webp) |
+| 035 | `/motion100 word-replacement` | **Word Replacement**: An old word is crossed out and a new one pops in | [Watch](assets/effects/035-word-replacement.webp) |
+| 036 | `/motion100 video-in-text` | **Video in Text**: Video plays inside the letters of a big word | [Watch](assets/effects/036-video-in-text.webp) |
+| 037 | `/motion100 marker-sweep` | **Marker Sweep**: A highlighter sweeps across your key phrase | [Watch](assets/effects/037-marker-sweep.webp) |
+| 038 | `/motion100 extruded-title` | **Extruded Title**: A 3D word stands up in front of you | [Watch](assets/effects/038-extruded-title.webp) |
+| 039 | `/motion100 perspective-wall` | **Perspective Wall**: Stacked words recede on a slanted wall beside you | [Watch](assets/effects/039-perspective-wall.webp) |
+| 040 | `/motion100 editorial-reveal` | **Editorial Reveal**: You appear on a magazine cover with headlines | [Watch](assets/effects/040-editorial-reveal.webp) |
 
 ### 041–050 · Social media and interfaces
 
-![Social media and interfaces effects 041 to 050: concept art of Sorav Jain](assets/categories/05-social-interfaces.webp)
+![Social media and interfaces effects 041 to 050, rendered by Motion 100 on a talking-head clip](assets/real/05-social-interfaces.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 041 | `dm-conversation` | **DM Conversation**: A DM chat thread pops up message by message | Planned |
-| 042 | `search-journey` | **Search Journey**: A search bar types your query | Planned |
-| 043 | `ai-response` | **AI Response**: A prompt and an AI answer card appear beside you | Planned |
-| 044 | `phone-showcase` | **Phone Showcase**: A phone screen with apps floats beside you | Planned |
-| 045 | `website-tour` | **Website Tour**: A browser window shows a site you're talking about | Planned |
-| 046 | `audience-reactions` | **Audience Reactions**: Comment and like cards stream in | Planned |
-| 047 | `notification-storm` | **Notification Storm**: Notification badges burst in around a bell | Planned |
-| 048 | `cursor-demo` | **Cursor Demo**: A cursor clicks a "Get started" button | Planned |
-| 049 | `profile-transformation` | **Profile Transformation**: A before-and-after profile card comparison | Planned |
-| 050 | `carousel-preview` | **Carousel Preview**: Carousel slides swipe beside you | Planned |
+| 041 | `/motion100 dm-conversation` | **DM Conversation**: A DM chat thread pops up message by message | [Watch](assets/effects/041-dm-conversation.webp) |
+| 042 | `/motion100 search-journey` | **Search Journey**: A search bar types your query | [Watch](assets/effects/042-search-journey.webp) |
+| 043 | `/motion100 ai-response` | **AI Response**: A prompt and an AI answer card appear beside you | [Watch](assets/effects/043-ai-response.webp) |
+| 044 | `/motion100 phone-showcase` | **Phone Showcase**: A phone screen with apps floats beside you | [Watch](assets/effects/044-phone-showcase.webp) |
+| 045 | `/motion100 website-tour` | **Website Tour**: A browser window shows a site you're talking about | [Watch](assets/effects/045-website-tour.webp) |
+| 046 | `/motion100 audience-reactions` | **Audience Reactions**: Comment and like cards stream in | [Watch](assets/effects/046-audience-reactions.webp) |
+| 047 | `/motion100 notification-storm` | **Notification Storm**: Notification badges burst in around a bell | [Watch](assets/effects/047-notification-storm.webp) |
+| 048 | `/motion100 cursor-demo` | **Cursor Demo**: A cursor clicks a "Get started" button | [Watch](assets/effects/048-cursor-demo.webp) |
+| 049 | `/motion100 profile-transformation` | **Profile Transformation**: A before-and-after profile card comparison | [Watch](assets/effects/049-profile-transformation.webp) |
+| 050 | `/motion100 carousel-preview` | **Carousel Preview**: Carousel slides swipe beside you | [Watch](assets/effects/050-carousel-preview.webp) |
 
 ### 051–060 · Data visualisation
 
-![Data visualisation effects 051 to 060: concept art of Sorav Jain](assets/categories/06-data-visualisation.webp)
+![Data visualisation effects 051 to 060, rendered by Motion 100 on a talking-head clip](assets/real/06-data-visualisation.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 051 | `revenue-counter` | **Revenue Counter**: A rupee amount counts up from zero | **Live preview** |
-| 052 | `growth-curve` | **Growth Curve**: A glowing line chart climbs upward | Planned |
-| 053 | `bar-race` | **Bar Race**: Ranked bars grow and race to their values | Planned |
-| 054 | `donut-breakdown` | **Donut Breakdown**: A donut chart fills in with percentages | Planned |
-| 055 | `conversion-funnel` | **Conversion Funnel**: A funnel narrows from leads to sales, with numbers | Planned |
-| 056 | `metric-dashboard` | **Metric Dashboard**: A dashboard of four key stats appears | Planned |
-| 057 | `global-reach` | **Global Reach**: A globe lights up with connections | Planned |
-| 058 | `journey-timeline` | **Journey Timeline**: A map path shows your journey phase by phase | Planned |
-| 059 | `percentage-ring` | **Percentage Ring**: A ring fills to your percentage | **Live preview** |
-| 060 | `comparison-table` | **Comparison Table**: A pricing or feature table with check marks | Planned |
+| 051 | `/motion100 revenue-counter` | **Revenue Counter**: A rupee amount counts up from zero | [Watch](assets/effects/051-revenue-counter.webp) |
+| 052 | `/motion100 growth-curve` | **Growth Curve**: A glowing line chart climbs upward | [Watch](assets/effects/052-growth-curve.webp) |
+| 053 | `/motion100 bar-race` | **Bar Race**: Ranked bars grow and race to their values | [Watch](assets/effects/053-bar-race.webp) |
+| 054 | `/motion100 donut-breakdown` | **Donut Breakdown**: A donut chart fills in with percentages | [Watch](assets/effects/054-donut-breakdown.webp) |
+| 055 | `/motion100 conversion-funnel` | **Conversion Funnel**: A funnel narrows from leads to sales, with numbers | [Watch](assets/effects/055-conversion-funnel.webp) |
+| 056 | `/motion100 metric-dashboard` | **Metric Dashboard**: A dashboard of four key stats appears | [Watch](assets/effects/056-metric-dashboard.webp) |
+| 057 | `/motion100 global-reach` | **Global Reach**: A globe lights up with connections | [Watch](assets/effects/057-global-reach.webp) |
+| 058 | `/motion100 journey-timeline` | **Journey Timeline**: A map path shows your journey phase by phase | [Watch](assets/effects/058-journey-timeline.webp) |
+| 059 | `/motion100 percentage-ring` | **Percentage Ring**: A ring fills to your percentage | [Watch](assets/effects/059-percentage-ring.webp) |
+| 060 | `/motion100 comparison-table` | **Comparison Table**: A pricing or feature table with check marks | [Watch](assets/effects/060-comparison-table.webp) |
 
 ### 061–070 · Transitions
 
-![Transitions effects 061 to 070: concept art of Sorav Jain](assets/categories/07-transitions.webp)
+![Transitions effects 061 to 070, rendered by Motion 100 on a talking-head clip](assets/real/07-transitions.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 061 | `hand-swipe` | **Hand Swipe**: Your hand swipe pushes the next scene in | Planned |
-| 062 | `paper-rip` | **Paper Rip**: The frame tears like paper to reveal the next shot | Planned |
-| 063 | `lens-dive` | **Lens Dive**: The camera dives through a lens into the next shot | Planned |
-| 064 | `whip-motion` | **Whip Motion**: A fast whip pan with motion blur | Planned |
-| 065 | `ink-spread` | **Ink Spread**: Colourful ink floods in to change scenes | Planned |
-| 066 | `light-burn` | **Light Burn**: A film light leak burns to the next shot | Planned |
-| 067 | `object-wipe` | **Object Wipe**: An object, such as a clapperboard, wipes across the frame | Planned |
-| 068 | `seamless-match` | **Seamless Match**: A match cut joins two shots in the same shape | Planned |
-| 069 | `pixel-break` | **Pixel Break**: The frame breaks into pixels and rebuilds | Planned |
-| 070 | `loop-return` | **Loop Return**: An arc of light carries the video back to its start | Planned |
+| 061 | `/motion100 hand-swipe` | **Hand Swipe**: Your hand swipe pushes the next scene in | [Watch](assets/effects/061-hand-swipe.webp) |
+| 062 | `/motion100 paper-rip` | **Paper Rip**: The frame tears like paper to reveal the next shot | [Watch](assets/effects/062-paper-rip.webp) |
+| 063 | `/motion100 lens-dive` | **Lens Dive**: The camera dives through a lens into the next shot | [Watch](assets/effects/063-lens-dive.webp) |
+| 064 | `/motion100 whip-motion` | **Whip Motion**: A fast whip pan with motion blur | [Watch](assets/effects/064-whip-motion.webp) |
+| 065 | `/motion100 ink-spread` | **Ink Spread**: Colourful ink floods in to change scenes | [Watch](assets/effects/065-ink-spread.webp) |
+| 066 | `/motion100 light-burn` | **Light Burn**: A film light leak burns to the next shot | [Watch](assets/effects/066-light-burn.webp) |
+| 067 | `/motion100 object-wipe` | **Object Wipe**: An object, such as a clapperboard, wipes across the frame | [Watch](assets/effects/067-object-wipe.webp) |
+| 068 | `/motion100 seamless-match` | **Seamless Match**: A match cut joins two shots in the same shape | [Watch](assets/effects/068-seamless-match.webp) |
+| 069 | `/motion100 pixel-break` | **Pixel Break**: The frame breaks into pixels and rebuilds | [Watch](assets/effects/069-pixel-break.webp) |
+| 070 | `/motion100 loop-return` | **Loop Return**: An arc of light carries the video back to its start | [Watch](assets/effects/070-loop-return.webp) |
 
 ### 071–080 · Visual effects
 
-![Visual effects effects 071 to 080: concept art of Sorav Jain](assets/categories/08-visual-effects.webp)
+![Visual effects effects 071 to 080, rendered by Motion 100 on a talking-head clip](assets/real/08-visual-effects.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 071 | `triple-role` | **Triple Role**: Three copies of you share one frame | Planned |
-| 072 | `hologram-display` | **Hologram Display**: A hologram dashboard rises from your hand | Planned |
-| 073 | `particle-form` | **Particle Form**: Half of you dissolves into glowing particles | Planned |
-| 074 | `energy-ring` | **Energy Ring**: A ring of energy spins around you | Planned |
-| 075 | `comic-freeze` | **Comic Freeze**: A comic-book freeze frame with a "POW!" burst | Planned |
-| 076 | `world-pause` | **World Pause**: Everything freezes mid-air while you keep moving | Planned |
-| 077 | `digital-breakdown` | **Digital Breakdown**: You glitch into digital fragments | Planned |
-| 078 | `mini-me` | **Mini Me**: A tiny version of you stands on your palm | Planned |
-| 079 | `mirror-dimension` | **Mirror Dimension**: Mirrored copies of you fold into a tunnel | Planned |
-| 080 | `portal-window` | **Portal Window**: A glowing portal opens onto another world | Planned |
+| 071 | `/motion100 triple-role` | **Triple Role**: Three copies of you share one frame | [Watch](assets/effects/071-triple-role.webp) |
+| 072 | `/motion100 hologram-display` | **Hologram Display**: A hologram dashboard rises from your hand | [Watch](assets/effects/072-hologram-display.webp) |
+| 073 | `/motion100 particle-form` | **Particle Form**: Half of you dissolves into glowing particles | [Watch](assets/effects/073-particle-form.webp) |
+| 074 | `/motion100 energy-ring` | **Energy Ring**: A ring of energy spins around you | [Watch](assets/effects/074-energy-ring.webp) |
+| 075 | `/motion100 comic-freeze` | **Comic Freeze**: A comic-book freeze frame with a "POW!" burst | [Watch](assets/effects/075-comic-freeze.webp) |
+| 076 | `/motion100 world-pause` | **World Pause**: Everything freezes mid-air while you keep moving | [Watch](assets/effects/076-world-pause.webp) |
+| 077 | `/motion100 digital-breakdown` | **Digital Breakdown**: You glitch into digital fragments | [Watch](assets/effects/077-digital-breakdown.webp) |
+| 078 | `/motion100 mini-me` | **Mini Me**: A tiny version of you stands on your palm | [Watch](assets/effects/078-mini-me.webp) |
+| 079 | `/motion100 mirror-dimension` | **Mirror Dimension**: Mirrored copies of you fold into a tunnel | [Watch](assets/effects/079-mirror-dimension.webp) |
+| 080 | `/motion100 portal-window` | **Portal Window**: A glowing portal opens onto another world | [Watch](assets/effects/080-portal-window.webp) |
 
 ### 081–090 · Business and marketing
 
-![Business and marketing effects 081 to 090: concept art of Sorav Jain](assets/categories/09-business-marketing.webp)
+![Business and marketing effects 081 to 090, rendered by Motion 100 on a talking-head clip](assets/real/09-business-marketing.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 081 | `salary-ladder` | **Salary Ladder**: Three salary cards climb like steps | **Live preview** |
-| 082 | `ad-spend-simulator` | **Ad Spend Simulator**: An ad dashboard shows budget, CTR and CPC | Planned |
-| 083 | `roi-calculator` | **ROI Calculator**: A calculator card works out return on investment | Planned |
-| 084 | `customer-journey` | **Customer Journey**: A winding path maps the steps from seeing to buying | Planned |
-| 085 | `automation-flow` | **Automation Flow**: Connected app icons show an automated workflow | Planned |
-| 086 | `brand-positioning` | **Brand Positioning**: A target with brand values around it | Planned |
-| 087 | `pricing-reveal` | **Pricing Reveal**: A box opens to reveal the price | Planned |
-| 088 | `product-callout` | **Product Callout**: Callout lines label a product's features | Planned |
-| 089 | `case-study` | **Case Study**: A case study report card with a results graph | Planned |
-| 090 | `business-ecosystem` | **Business Ecosystem**: Linked icons show how a business fits together | Planned |
+| 081 | `/motion100 salary-ladder` | **Salary Ladder**: Three salary cards climb like steps | [Watch](assets/effects/081-salary-ladder.webp) |
+| 082 | `/motion100 ad-spend-simulator` | **Ad Spend Simulator**: An ad dashboard shows budget, CTR and CPC | [Watch](assets/effects/082-ad-spend-simulator.webp) |
+| 083 | `/motion100 roi-calculator` | **ROI Calculator**: A calculator card works out return on investment | [Watch](assets/effects/083-roi-calculator.webp) |
+| 084 | `/motion100 customer-journey` | **Customer Journey**: A winding path maps the steps from seeing to buying | [Watch](assets/effects/084-customer-journey.webp) |
+| 085 | `/motion100 automation-flow` | **Automation Flow**: Connected app icons show an automated workflow | [Watch](assets/effects/085-automation-flow.webp) |
+| 086 | `/motion100 brand-positioning` | **Brand Positioning**: A target with brand values around it | [Watch](assets/effects/086-brand-positioning.webp) |
+| 087 | `/motion100 pricing-reveal` | **Pricing Reveal**: A box opens to reveal the price | [Watch](assets/effects/087-pricing-reveal.webp) |
+| 088 | `/motion100 product-callout` | **Product Callout**: Callout lines label a product's features | [Watch](assets/effects/088-product-callout.webp) |
+| 089 | `/motion100 case-study` | **Case Study**: A case study report card with a results graph | [Watch](assets/effects/089-case-study.webp) |
+| 090 | `/motion100 business-ecosystem` | **Business Ecosystem**: Linked icons show how a business fits together | [Watch](assets/effects/090-business-ecosystem.webp) |
 
 ### 091–100 · Storytelling
 
-![Storytelling effects 091 to 100: concept art of Sorav Jain](assets/categories/10-storytelling.webp)
+![Storytelling effects 091 to 100, rendered by Motion 100 on a talking-head clip](assets/real/10-storytelling.webp)
 
-| ID | Effect | What happens | Status |
+| ID | Type this | What happens | Preview |
 |---|---|---|---|
-| 091 | `myth-vs-fact` | **Myth vs Fact**: Myth and fact labels face off | Planned |
-| 092 | `choose-your-side` | **Choose Your Side**: Two rival sides clash behind you | Planned |
-| 093 | `thought-cloud` | **Thought Cloud**: A thought bubble with an idea appears above your head | Planned |
-| 094 | `memory-window` | **Memory Window**: A memory plays in a floating window | Planned |
-| 095 | `decision-tree` | **Decision Tree**: A flowchart branches to the right choice | Planned |
-| 096 | `expectation-reality` | **Expectation Reality**: Expectation and reality images side by side | Planned |
-| 097 | `problem-solution` | **Problem Solution**: A problem maze leads to a solution | Planned |
-| 098 | `question-reveal` | **Question Reveal**: A giant question mark turns into an answer | Planned |
-| 099 | `visual-metaphor` | **Visual Metaphor**: An illustrated metaphor, such as a growing tree, explains your idea | Planned |
-| 100 | `signature-finale` | **Signature Finale**: A branded end card with your signature | **Live preview** |
+| 091 | `/motion100 myth-vs-fact` | **Myth vs Fact**: Myth and fact labels face off | [Watch](assets/effects/091-myth-vs-fact.webp) |
+| 092 | `/motion100 choose-your-side` | **Choose Your Side**: Two rival sides clash behind you | [Watch](assets/effects/092-choose-your-side.webp) |
+| 093 | `/motion100 thought-cloud` | **Thought Cloud**: A thought bubble with an idea appears above your head | [Watch](assets/effects/093-thought-cloud.webp) |
+| 094 | `/motion100 memory-window` | **Memory Window**: A memory plays in a floating window | [Watch](assets/effects/094-memory-window.webp) |
+| 095 | `/motion100 decision-tree` | **Decision Tree**: A flowchart branches to the right choice | [Watch](assets/effects/095-decision-tree.webp) |
+| 096 | `/motion100 expectation-reality` | **Expectation Reality**: Expectation and reality images side by side | [Watch](assets/effects/096-expectation-reality.webp) |
+| 097 | `/motion100 problem-solution` | **Problem Solution**: A problem maze leads to a solution | [Watch](assets/effects/097-problem-solution.webp) |
+| 098 | `/motion100 question-reveal` | **Question Reveal**: A giant question mark turns into an answer | [Watch](assets/effects/098-question-reveal.webp) |
+| 099 | `/motion100 visual-metaphor` | **Visual Metaphor**: An illustrated metaphor, such as a growing tree, explains your idea | [Watch](assets/effects/099-visual-metaphor.webp) |
+| 100 | `/motion100 signature-finale` | **Signature Finale**: A branded end card with your signature | [Watch](assets/effects/100-signature-finale.webp) |
 <!-- effects:end -->
 
-The full contact sheet of all 100 concepts is [Motion100.svg](Motion100.svg).
+The original AI concept art for all 100 effects is in [Motion100.svg](Motion100.svg).
+
+## Tips
+
+- Vertical phone videos with you in frame work best.
+- Say the timing in plain words ("when I say 'watch'"). It finds the exact second from your speech.
+- Counters, charts and salaries should use your real numbers. Tell it what they are.
+- Product, memory and comparison effects look best with your own pictures: say "use this image".
+- It renders at 1080p. Ask for 4K if you want it (slower).
+
+## Use it with ChatGPT on the web
+
+ChatGPT on the web can't install skills. You can still brief it with an effect ID and name, the timing, the text and where it goes:
+
+> Adapt 081 Salary Ladder to reveal ₹20K, ₹50K and ₹1L as I say each amount. Keep the cards clear of my face and leave the bottom 15% for subtitles.
+
+For the full render, use Claude Code or Codex.
+
+## Try it in your browser
+
+Ten effects also run live in the [browser studio](https://sorav-jain.github.io/CHATGPT-CLAUDE-VIDEO-EFFECTS/studio.html), on your phone or computer, with no install. Pick a local clip to see it on your own footage. Tap any other effect there to watch its rendered preview.
 
 ## Honest notes
 
-- The artwork is AI-generated concept art of Sorav Jain. It shows the intended look, not a finished render.
-- The 10 live effects are four-second browser previews. They don't add sound, captions or export a video.
-- AI assistants draft and you approve. Watch the result before you post.
+- These are starter versions with smart defaults. They draft, you approve: watch the result before you post.
+- No music, sound effects or captions are added. Add those in your editor.
+- Effects that cut you out of the background work best with a clear gap between you and the wall.
+- Visual effects such as Triple Role, Mini Me and Portal Window are stylised motion graphics, not Hollywood VFX.
 
 ## Feedback and contributions
 
 [Open an issue](https://github.com/sorav-jain/CHATGPT-CLAUDE-VIDEO-EFFECTS/issues) with the effect ID, browser, expected result and what happened. Use sample footage you have permission to share. For a new prototype, keep the existing ID, document its inputs and test it on both the demo card and a vertical clip.
 
-To change an effect's name or description, edit [data/effects.tsv](data/effects.tsv) and run `python3 tools/build.py`. That updates this README and the website together.
+Each effect is one Python function in [scripts/motion/effects](scripts/motion/effects). The [authoring guide](scripts/motion/effects/README.md) explains how to write one. To change a name or description, edit [data/effects.tsv](data/effects.tsv) and run `python3 tools/build.py`, which updates this README and the website together. To re-render every preview from your own clip, run `python3 tools/render_showcase.py your-clip.mp4`.
 
 ## Licence and credits
 
-This independent Digital Scholar project has no affiliation with OpenAI or Anthropic. No reuse licence has been added yet. Please contact Sorav Jain ([@sorav-jain](https://github.com/sorav-jain) on GitHub, [@soravjain](https://www.instagram.com/soravjain/) on Instagram) before you redistribute the code or artwork.
+Face detection: [OpenCV YuNet](https://github.com/opencv/opencv_zoo) (MIT). Person cut-out: PP-HumanSeg from the [OpenCV Model Zoo](https://github.com/opencv/opencv_zoo) (Apache 2.0). Fonts: Anton, Archivo Black, Inter, Playfair Display and Space Mono (SIL OFL), and Permanent Marker (Apache 2.0); licences are in [fonts](fonts).
+
+This independent Digital Scholar project has no affiliation with OpenAI or Anthropic. No reuse licence has been added yet for the effects code and artwork. Please contact Sorav Jain ([@sorav-jain](https://github.com/sorav-jain) on GitHub, [@soravjain](https://www.instagram.com/soravjain/) on Instagram) before you redistribute the code or artwork.

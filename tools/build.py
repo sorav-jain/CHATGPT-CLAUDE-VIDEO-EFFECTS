@@ -7,7 +7,6 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-LIVE = {1, 2, 26, 31, 33, 37, 51, 59, 81, 100}
 CATEGORIES = [
     ("Camera and movement", "camera-movement"),
     ("Subject and depth", "subject-depth"),
@@ -37,13 +36,13 @@ def readme_block():
     for c, (title, s) in enumerate(CATEGORIES):
         first = c * 10 + 1
         out.append(f"### {first:03d}–{first + 9:03d} · {title}\n")
-        out.append(f"![{title} effects {first:03d} to {first + 9:03d}: concept art of Sorav Jain]"
-                   f"(assets/categories/{c + 1:02d}-{s}.webp)\n")
-        out.append("| ID | Effect | What happens | Status |")
+        out.append(f"![{title} effects {first:03d} to {first + 9:03d}, rendered by Motion 100 on a talking-head clip]"
+                   f"(assets/real/{c + 1:02d}-{s}.webp)\n")
+        out.append("| ID | Type this | What happens | Preview |")
         out.append("|---|---|---|---|")
         for num, name, what in effects[c * 10:c * 10 + 10]:
-            status = "**Live preview**" if num in LIVE else "Planned"
-            out.append(f"| {num:03d} | `{slug(name)}` | **{name}**: {what} | {status} |")
+            sl = slug(name)
+            out.append(f"| {num:03d} | `/motion100 {sl}` | **{name}**: {what} | [Watch](assets/effects/{num:03d}-{sl}.webp) |")
         out.append("")
     return "\n".join(out)
 
@@ -54,13 +53,14 @@ def html_block():
         first = c * 10 + 1
         items = []
         for num, name, what in effects[c * 10:c * 10 + 10]:
-            tag = ' <span class="live">Live preview</span>' if num in LIVE else ""
-            items.append(f'<li id="e{num:03d}"><b>{num:03d} · {html.escape(name)}</b>{tag}'
-                         f'<br><span>{html.escape(what)}</span></li>')
+            sl = slug(name)
+            items.append(
+                f'<li id="e{num:03d}"><img src="assets/effects/{num:03d}-{sl}.webp" width="270" height="480" loading="lazy" '
+                f'alt="{html.escape(name)} effect rendered on a talking-head video">'
+                f'<b>{num:03d} · {html.escape(name)}</b><span>{html.escape(what)}</span>'
+                f'<code>/motion100 {sl}</code></li>')
         out.append(
             f'    <article class="cat" id="{s}"><h3>{first:03d}–{first + 9:03d} · {title}</h3>'
-            f'<img src="assets/categories/{c + 1:02d}-{s}.webp" width="825" height="538" loading="lazy" '
-            f'alt="{title} effects {first:03d} to {first + 9:03d}, shown as concept art of Sorav Jain">'
             f'<ol>{"".join(items)}</ol></article>')
     return "\n".join(out)
 
