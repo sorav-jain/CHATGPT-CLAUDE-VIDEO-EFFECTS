@@ -44,21 +44,31 @@ def _text_mask(s, kind, size, pad):
     return m, (tw, th)
 
 
+_STEXT = {}
+
+
 def _stext(L, s, xy, size, kind, fill, anchor="mm", opacity=1.0, shadow=0):
     """D.text with a soft shadow, but blurring only a small sprite instead of a full-frame layer."""
     if opacity <= 0.005:
         return
     f = D.font(kind, size)
-    l, t, r, b = f.getbbox(s, anchor="mm")
-    pad = int(shadow * 3) + 4
-    w, h = int(r - l) + pad * 2, int(b - t) + pad * 2
-    spr = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    c = (pad - l, pad - t)
-    if shadow:
-        sh = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).text((c[0], c[1] + shadow * 0.4), s, font=f, fill=(0, 0, 0, 150), anchor="mm")
-        spr.alpha_composite(sh.filter(ImageFilter.GaussianBlur(shadow)))
-    ImageDraw.Draw(spr).text(c, s, font=f, fill=D._rgba(fill), anchor="mm")
+    key = (s, kind, int(size), tuple(fill), int(shadow))
+    if key not in _STEXT:
+        l, t, r, b = f.getbbox(s, anchor="mm")
+        pad = int(shadow * 3) + 4
+        w, h = int(r - l) + pad * 2, int(b - t) + pad * 2
+        spr = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        c = (pad - l, pad - t)
+        if shadow:
+            sh = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).text((c[0], c[1] + shadow * 0.4), s, font=f, fill=(0, 0, 0, 150), anchor="mm")
+            spr.alpha_composite(sh.filter(ImageFilter.GaussianBlur(shadow)))
+        ImageDraw.Draw(spr).text(c, s, font=f, fill=D._rgba(fill), anchor="mm")
+        if len(_STEXT) > 64:
+            _STEXT.clear()
+        _STEXT[key] = (spr, c)
+    spr, c = _STEXT[key]
+    w, h = spr.size
     x, y = xy
     tw = f.getlength(s)
     if anchor[0] == "l":
@@ -664,6 +674,8 @@ def editorial_reveal(fx):
         parts = badge.split(" ", 1)
         num, rest = (parts[0], parts[1] if len(parts) > 1 else "") if parts[0][:1].isdigit() else ("", badge)
         r = 118 * S
+        bsp = fx.state.get("badge")
+    if badge and bp > 0.01 and bsp is None:
         bsp = Image.new("RGBA", (int(r * 2.4), int(r * 2.4)), (0, 0, 0, 0))
         c_ = bsp.width / 2
         D.drop_shadow(bsp, (c_ - r, c_ - r, c_ + r, c_ + r), int(r), int(14 * S))
@@ -674,6 +686,8 @@ def editorial_reveal(fx):
             D.text(bsp, rest, (c_, c_ + 52 * S), 30 * S, "sans-black", INK, max_w=r * 1.6)
         else:
             D.text(bsp, rest, (c_, c_), 40 * S, "sans-black", INK, max_w=r * 1.6)
+        fx.state["badge"] = bsp
+    if badge and bp > 0.01:
         bx = (x0 + avail * 0.72) if side < 0 else (x1 - avail * 0.72)
         by = hy - 210 * S
         D.paste(L, bsp, (bx, by), scale=bp, rotate=-10, opacity=vis)
