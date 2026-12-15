@@ -1,10 +1,10 @@
 # Motion 100 · Video effects for ChatGPT and Claude
 
-**Sorav Jain × Digital Scholar** · [@soravjain](https://www.instagram.com/soravjain/)
+**Sorav Jain × Digital Scholar** · [Follow @soravjain on Instagram ↗](https://www.instagram.com/soravjain/)
 
 Choose a visual idea for an Instagram Reel or YouTube Short, then use its ID to brief an editor or AI coding assistant. Try **10 browser prototypes** on your own footage. The other **90 concepts are planned**.
 
-[Try the studio](studio.html) · [Browse the index](#effect-index) · [Copy a prompt](#editing-prompts) · [View the poster](Motion100.svg)
+[Get the swipe gallery](studio.html) · [Browse the index](#effect-index) · [Copy a prompt](#editing-prompts) · [View the poster](Motion100.svg)
 
 [![Sorav Jain demonstrating 100 visual concepts, arranged in ten rows from camera movement to storytelling](Motion100.svg)](Motion100.svg)
 
@@ -13,10 +13,13 @@ Choose a visual idea for an Instagram Reel or YouTube Short, then use its ID to 
 ## Try a four-second preview
 
 1. Open [studio.html](studio.html) and select **Download raw file**. Open the downloaded file in Chrome.
-2. Choose **081 · Salary Ladder**. Keep the demo card or select a local video. A vertical clip works best.
-3. Enter `₹20,000|₹50,000|₹1,00,000` and click **Replay from start**. The vertical bars separate the three labels.
+2. The first panel shows all ten working previews. Swipe sideways, use the arrows or pick a category to browse ten cards at a time. Select a **Preview** card to load its animation. Cards marked **Planned** are visual references.
+3. Choose **081 · Salary Ladder**. Keep the demo card or select a local video. A vertical clip works best.
+4. Enter `₹20,000|₹50,000|₹1,00,000` and click **Replay from start**. The vertical bars separate the three labels.
 
 The studio runs locally without an API key. It displays a muted 9:16 centre crop and loops the animation every four seconds. It does not upload footage, mix audio or export MP4 files. If playback fails, try an H.264 MP4. For camera effects, use a clip with space around the subject.
+
+For more editing ideas, [follow Sorav Jain on Instagram](https://www.instagram.com/soravjain/). This is optional. The gallery works offline without an Instagram account.
 
 ## Editing prompts
 
