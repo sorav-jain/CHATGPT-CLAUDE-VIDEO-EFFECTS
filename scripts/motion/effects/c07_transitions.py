@@ -123,33 +123,51 @@ def _shot_b(fx, k):
     return _zoom_img(fx.frame, zz, cx, cy)
 
 
-def _glow_np(L, radius, strength=1.0, f=4):
-    """Premultiplied blurred RGB (float 0-255) of an RGBA image, computed at 1/f size."""
+def _f32(m):
+    return np.ascontiguousarray(m, dtype=np.float32)
+
+
+def _mix(a, b, w):
+    """Per-pixel a*(1-w) + b*w for uint8 images, w float32 (H, W) in 0..1. Fast (OpenCV)."""
+    w = _f32(np.clip(w, 0, 1))
+    return cv2.blendLinear(np.ascontiguousarray(a, np.uint8), np.ascontiguousarray(b, np.uint8), 1 - w, w)
+
+
+def _over(fx, L, opacity=1.0, hide=None):
+    a = np.asarray(L)
+    al = a[..., 3]
+    if not al.any() or opacity <= 0.003:
+        return
+    w = al.astype(np.float32) * (opacity / 255.0)
+    if hide is not None:
+        w *= (1 - hide)
+    fx.frame = _mix(fx.frame, a[..., :3], w)
+
+
+def _glow8(L, radius, strength=1.0, f=4):
+    """Soft glow (uint8 RGB, premultiplied) of an RGBA image, worked out at 1/f size."""
     a = np.asarray(L)
     H, W = a.shape[:2]
-    small = cv2.resize(a, (max(1, W // f), max(1, H // f)), interpolation=cv2.INTER_AREA).astype(np.float32)
-    pm = small[..., :3] * (small[..., 3:4] / 255.0)
+    small = cv2.resize(a, (max(1, W // f), max(1, H // f)), interpolation=cv2.INTER_AREA)
+    al = np.ascontiguousarray(small[..., 3])
+    pm = cv2.multiply(np.ascontiguousarray(small[..., :3]), cv2.merge([al, al, al]), scale=1 / 255.0)
     pm = cv2.GaussianBlur(pm, (0, 0), max(0.6, radius / f))
-    return cv2.resize(pm, (W, H), interpolation=cv2.INTER_LINEAR) * strength
+    g = cv2.resize(pm, (W, H), interpolation=cv2.INTER_LINEAR)
+    if strength != 1.0:
+        g = cv2.convertScaleAbs(g, alpha=strength)
+    return g
 
 
 def _screen(frame, light):
-    """Screen-blend a float light layer (0-255) onto a uint8 frame."""
-    f = frame.astype(np.float32)
-    return (255 - (255 - f) * (255 - np.clip(light, 0, 255)) / 255).astype(np.uint8)
+    """Screen-blend light (uint8 or float 0-255) onto a uint8 frame."""
+    l8 = light if light.dtype == np.uint8 else cv2.convertScaleAbs(light)
+    return cv2.bitwise_not(cv2.multiply(cv2.bitwise_not(frame), cv2.bitwise_not(l8), scale=1 / 255.0))
 
 
-def _over_glow(fx, L, radius, strength=1.0, behind=False):
+def _over_glow(fx, L, radius, strength=1.0):
     """Composite a layer with a soft additive glow."""
-    g = _glow_np(L, radius, strength)
-    if behind:
-        m = fx.mask()[..., None]
-        lit = _screen(fx.frame, g)
-        fx.frame = (fx.frame * m + lit * (1 - m)).astype(np.uint8)
-        fx.behind(L)
-    else:
-        fx.frame = _screen(fx.frame, g)
-        fx.over(L)
+    fx.frame = _screen(fx.frame, _glow8(L, radius, strength))
+    _over(fx, L)
 
 
 def _blend(a, b, w):
@@ -284,13 +302,17 @@ def _tear_masks(fx, seed, flip):
 def _rip(fx, img, under, c, seed, flip):
     W, H, S = fx.W, fx.H, fx.S
     top_core, top_all, bot_core, bot_all, paper, _ = _tear_masks(fx, seed, flip)
-    f = img.astype(np.float32)
-    top = np.dstack([f * top_core[..., None] + paper * (1 - top_core[..., None]), top_all * 255])
-    bot = np.dstack([f * bot_core[..., None] + paper * (1 - bot_core[..., None]), bot_all * 255])
+    key = ("tear8", seed, flip)
+    if key not in fx.state:
+        fx.state[key] = (np.clip(paper, 0, 255).astype(np.uint8), (top_all * 255).astype(np.uint8),
+                         (bot_all * 255).astype(np.uint8))
+    paper8, ta8, ba8 = fx.state[key]
+    top = np.dstack([_mix(paper8, img, top_core), ta8])
+    bot = np.dstack([_mix(paper8, img, bot_core), ba8])
     e = ease_in(c)
     gap = 26 * S * ease_out(c / 0.25)
     dist = H * 0.95 * e + gap
-    out = under.astype(np.float32)
+    out = under
     layers = []
     for piece, sgn in ((bot, 1), (top, -1)):
         rot = sgn * (-7 * e - 1.2 * ease_out(c / 0.25)) * (-1 if flip else 1)
@@ -301,16 +323,15 @@ def _rip(fx, img, under, c, seed, flip):
         A[1, 2] += sgn * dist
         layers.append(cv2.warpAffine(piece, A, (W, H), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0)))
     # soft shadow the pieces cast on what is underneath
-    al = np.maximum(layers[0][..., 3], layers[1][..., 3]) / 255.0
-    sm = cv2.resize(al, (W // 8, H // 8), interpolation=cv2.INTER_AREA)
+    al = np.maximum(layers[0][..., 3], layers[1][..., 3])
+    sm = cv2.resize(al, (W // 8, H // 8), interpolation=cv2.INTER_AREA).astype(np.float32) / 255.0
     sm = cv2.GaussianBlur(sm, (0, 0), 3)
     sm = cv2.resize(sm, (W, H))
     sh = np.roll(sm, int(14 * S), axis=0)
-    out *= (1 - 0.55 * sh)[..., None]
+    out = _mix(out, np.zeros_like(out), 0.55 * sh)
     for lay in layers:
-        a = lay[..., 3:4] / 255.0
-        out = out * (1 - a) + lay[..., :3] * a
-    return np.clip(out, 0, 255).astype(np.uint8)
+        out = _mix(out, lay[..., :3], lay[..., 3].astype(np.float32) / 255.0)
+    return out
 
 
 @effect("paper-rip", 62, "Paper Rip", text="THE TRUTH|What nobody tells you", opts=dict(CARD_OPTS))
@@ -398,12 +419,12 @@ def lens_dive(fx):
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         fx.state["grid"] = (xx, yy)
     xx, yy = fx.state["grid"]
-    dist = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2)
-    m = np.clip((R - dist) / (3 * S) + 0.5, 0, 1)[..., None]
+    dist = cv2.magnitude(xx - np.float32(cx), yy - np.float32(cy))
+    m = np.clip((R - dist) / (3 * S) + 0.5, 0, 1)
     # the glass darkens the edge of the inside a touch
-    edge = np.clip(1 - (R - dist) / (R * 0.35 + 1), 0, 1)[..., None] * 0.35
-    inside = inner.astype(np.float32) * (1 - edge)
-    fx.frame = (out_img * (1 - m) + inside * m).astype(np.uint8)
+    edge = np.clip(1 - (R - dist) / (R * 0.35 + 1), 0, 1) * 0.35
+    inside = _mix(inner, np.zeros_like(inner), edge)
+    fx.frame = _mix(out_img, inside, m)
     L = fx.layer()
     op = ease_out(k / 0.15) * (1 - ease_in(clamp((k - 0.85) / 0.15)))
     _lens_ring(fx, L, cx, cy, R, col, op, fx.t * 260)
@@ -460,7 +481,7 @@ def whip_motion(fx):
             x = rng.uniform(-0.2, 1.0) * W
             ln = rng.uniform(0.2, 0.6) * W
             d.line([(x, y), (x + ln, y)], fill=D._rgba(WHITE, 0.22 * speed * rng.uniform(0.4, 1)), width=max(1, int(rng.uniform(2, 5) * S)))
-        fx.over(L)
+        _over(fx, L)
 
 
 # --------------------------------------------------------------------------
@@ -491,27 +512,31 @@ def _ink(fx, under, target, c, seed, flip, cols):
     W, H = fx.W, fx.H
     F, tex = _ink_field(fx, seed, flip)
     wob = 0.015 * np.sin(fx.t * 3 + F * 20)
-    out = under.astype(np.float32)
+    out = under
     span = 0.2
     total = 1 + span * len(cols) + 0.08
-    tex_full = None
     for i, col in enumerate(cols + [None]):
         th = c * total - span * i
         m = np.clip((th - F + wob) / (0.025 if col is None else 0.07), 0, 1) ** 1.5
         if not m.any():
             continue
-        mf = cv2.resize(m, (W, H), interpolation=cv2.INTER_LINEAR)[..., None]
+        mf = cv2.resize(m.astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)
         if col is None:
-            src = target.astype(np.float32)
+            src = target
         else:
-            if tex_full is None:
-                tex_full = cv2.resize(tex, (W, H), interpolation=cv2.INTER_LINEAR)[..., None]
-            src = np.array(col, np.float32) * (0.45 + 0.85 * tex_full) + 60 * np.clip(tex_full - 0.7, 0, 1)
+            key = ("inktex", seed, tuple(col))
+            if key not in fx.state:
+                # inky colour with darker and lighter swirls (worked out once)
+                lt = (np.array(col, np.float32) * (0.45 + 0.85 * tex[..., None]) + 60 * np.clip(tex[..., None] - 0.7, 0, 1))
+                fx.state[key] = cv2.resize(np.clip(lt, 0, 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR)
+            src = fx.state[key]
             # darker rim at the advancing edge, like wet ink
-            rim = cv2.resize(np.clip(1 - np.abs(th - F) / 0.05, 0, 1), (W, H))[..., None]
-            src = src * (1 - 0.35 * rim)
-        out = out * (1 - mf) + src * mf
-    return np.clip(out, 0, 255).astype(np.uint8)
+            rim = np.clip(1 - np.abs(th - F) / 0.05, 0, 1) * (F < th + 0.05)
+            if rim.any():
+                rim = cv2.resize((rim * 0.35).astype(np.float32), (W, H))
+                src = _mix(src, np.zeros_like(src), rim)
+        out = _mix(out, src, mf)
+    return out
 
 
 @effect("ink-spread", 65, "Ink Spread", text="NEW IDEA|Let's build it",
@@ -670,7 +695,7 @@ def object_wipe(fx):
     spr2 = Image.fromarray(a, "RGBA").rotate(-7, resample=Image.BILINEAR, expand=True)
     L = fx.layer()
     D.paste(L, spr2, (x, H * 0.47), "mm")
-    fx.over(L)
+    _over(fx, L)
     if abs(e - 0.5) < 0.04:
         fx.frame = cv2.addWeighted(fx.frame, 1, np.full_like(fx.frame, 255), 0.25 * (1 - abs(e - 0.5) / 0.04), 0)
 
@@ -720,7 +745,7 @@ def seamless_match(fx):
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         fx.state["grid"] = (xx, yy)
     xx, yy = fx.state["grid"]
-    inside = np.clip((R - np.sqrt((xx - fcx) ** 2 + (yy - fcy) ** 2)) / (2 * S) + 0.5, 0, 1)[..., None]
+    inside = np.clip((R - cv2.magnitude(xx - np.float32(fcx), yy - np.float32(fcy))) / (2 * S) + 0.5, 0, 1)
     if u <= 1:
         k = u
         ring = ease_in_out(k / 0.4)
@@ -734,9 +759,9 @@ def seamless_match(fx):
         ring = 1 - ease_in_out((k - 0.62) / 0.38)
         a, b = _shot_b(fx, k), card
     m, v = _diag_mask(fx, sweep)
-    outside_img = a * (1 - m[..., None]) + b * m[..., None]
-    in_img = a * (1 - fill) + b * fill
-    fx.frame = (outside_img * (1 - inside) + in_img * inside).astype(np.uint8)
+    outside_img = _mix(a, b, m)
+    in_img = cv2.addWeighted(np.ascontiguousarray(a), 1 - fill, np.ascontiguousarray(b), fill, 0)
+    fx.frame = _mix(outside_img, in_img, inside)
     L = fx.layer()
     d = ImageDraw.Draw(L)
     if ring > 0.005:
