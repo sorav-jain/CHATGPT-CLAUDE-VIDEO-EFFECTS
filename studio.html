@@ -1,0 +1,94 @@
+<!doctype html>
+<meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Motion 100 • Digital Scholar</title>
+<style>
+body{background:#111116;color:#fafafa;font:16px system-ui;margin:0;display:flex;align-items:center;justify-content:center;gap:5vw;flex-wrap:wrap;min-height:100vh}
+main{width:min(360px,90vw);padding:24px 0}small{color:#baff72;letter-spacing:2px}
+h1{font-size:52px;letter-spacing:-3px;margin:10px 0}p{color:#aaaabb;line-height:1.5}
+input,select,button{display:block;margin:8px 0 20px;background:#23232c;color:white;border:1px solid #444452;padding:13px;border-radius:10px;width:100%;box-sizing:border-box;font:inherit}
+button{background:#baff72;color:#121218;font-weight:bold;cursor:pointer}
+canvas{width:min(90vw,44vh);border-radius:24px}
+</style>
+<main><small>DIGITAL SCHOLAR / 01</small><h1>Motion 100</h1>
+<p>Preview a four-second loop on a sample card or your own footage. Your clip stays on this device.</p>
+<label>Effect<select id="fx"></select></label>
+<label>Text or values<input id="copy" maxlength="60"></label>
+<label>Local clip · muted<input id="file" type="file" accept="video/*"></label>
+<button id="restart">Replay from start ↻</button><p id="note">Preview only · 9:16 centre crop</p></main>
+<canvas width="720" height="1280"></canvas>
+<script>
+const presets = {
+  1:['Impact zoom','BIG IDEA'],2:['Cinematic drift','FOCUS'],
+  26:['Dotted explainer','Your offer'],31:['Word impact','CREATE'],
+  33:['Typewriter pro','What if we tried AI?'],37:['Marker sweep','Human judgement'],
+  51:['Revenue counter','100000'],59:['Percentage ring','82'],
+  81:['Salary ladder','₹20,000|₹50,000|₹1,00,000'],100:['Signature finale','Digital Scholar']
+};
+const el=id=>document.getElementById(id), select=el('fx'), field=el('copy');
+const c=document.querySelector('canvas').getContext('2d'), video=document.createElement('video');
+video.muted=video.loop=video.playsInline=true;
+for(const [id,[title]] of Object.entries(presets)) select.add(new Option(id.padStart(3,'0')+'   '+title,id));
+let start=0;
+function replay(){
+  start=performance.now();
+  if(video.src){video.currentTime=0;video.play().catch(()=>el('note').textContent='Try a browser-compatible MP4.')}
+}
+el('restart').onclick=replay;
+select.onchange=()=>{field.value=presets[select.value][1];replay()};
+select.value='81';select.onchange();
+el('file').onchange=e=>{
+  if(!e.target.files.length)return;
+  if(video.src) URL.revokeObjectURL(video.src);
+  video.src=URL.createObjectURL(e.target.files[0]);replay();
+};
+const lime='#baff72', dark='#11111c';
+function text(s,y,size,color='white',x=360,width=610){
+  c.fillStyle=color;c.font='900 '+size+'px Arial,sans-serif';c.textAlign='center';
+  c.textBaseline='middle';c.fillText(s,x,y,width);
+}
+function box(x,y,w,h,color){
+  c.fillStyle=color;c.beginPath();c.roundRect(x,y,w,h,18);c.fill();
+}
+const ease=v=>1-(1-Math.min(1,Math.max(0,v)))**3;
+function frame(now){
+  const t=((now-start)/4000)%1, k=+select.value,s=field.value,p=ease(t*3);
+  const zoom=k===1?1+0.22*ease(t*10)*(1-ease((t-.65)*4)):k===2?1.12:1;
+  c.save();c.translate(360+(k===2?38*Math.sin(6.283*t):0),640);c.scale(zoom,zoom);c.translate(-360,-640);
+  if(video.readyState>=2){
+    const w=video.videoWidth,h=video.videoHeight,r=Math.max(720/w,1280/h);
+    c.drawImage(video,360-w*r/2,640-h*r/2,w*r,h*r);
+  }else{
+    const g=c.createLinearGradient(0,0,720,1280);
+    g.addColorStop(0,'#6951cb');g.addColorStop(1,dark);c.fillStyle=g;c.fillRect(0,0,720,1280);
+    c.strokeStyle='#ffffff40';c.lineWidth=2;
+    for(let i=0;i<22;i++){
+      c.beginPath();c.ellipse(360,525,155+i*11,300,i*.09,0,Math.PI*2);c.stroke();
+    }
+    text('M / 100',151,25,lime);
+    text(k<3?s:'Motion',515,109);
+    text('DIGITAL SCHOLAR',1160,23);
+  }
+  c.restore();c.save();
+  c.shadowColor='#0007';c.shadowBlur=14;
+  if(k===26){
+    c.strokeStyle=lime;c.lineWidth=6;c.setLineDash([6,12]);c.beginPath();c.moveTo(190,630);c.lineTo(190+230*p,630+200*p);c.stroke();
+    c.globalAlpha=p;box(240,830,390,84,dark);text(s,872,39,lime,435,350);
+  }
+  if(k===31){c.translate(360,915);const a=ease(t*6)+.14*Math.sin(Math.PI*ease(t*4));c.scale(a,a);text(s,0,122,lime,0)}
+  if(k===33){box(40,860,640,110,dark);text(s.slice(0,Math.ceil(s.length*Math.min(1,t*1.65)))+(Math.floor(t*12)%2?'|':''),915,49,lime)}
+  if(k===37){box(42,860,636*p,110,lime);text(s,915,62,p>.6?dark:'white')}
+  if(k===51)text('₹'+Math.round((Number(s)||0)*p).toLocaleString('en-IN'),920,106,lime);
+  if(k===59){
+    const n=Math.max(0,Math.min(100,Number(s)||0))*p;
+    c.beginPath();c.strokeStyle=lime;c.lineWidth=18;c.arc(360,932,111,-Math.PI/2,Math.PI*(n/50-.5));c.stroke();text(Math.round(n)+'%',932,55);
+  }
+  if(k===81)s.split('|').slice(0,3).forEach((v,i)=>{
+    const q=ease((t-i*.19)*5),x=70+i*46-580*(1-q),y=938-i*118;
+    box(x,y,490,98,i===2?lime:dark);text('0'+(i+1),y+49,24,i===2?dark:lime,x+49);
+    text(v,y+49,55,i===2?dark:'white',x+286,360);
+  });
+  if(k===100){c.globalAlpha=p;box(55,848,610,140,dark);text(s,915+45*(1-p),61,'white',360,550);box(360-210*p,964,420*p,6,lime)}
+  c.restore();requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
